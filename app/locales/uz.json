@@ -1,0 +1,111 @@
+{
+    "labels": {
+        "home": "Home",
+        "about": "Biz haqimizda",
+        "completed_projects": "Tugallangan projektlar",
+        "ready_plans": "Tayyor planlar",
+        "news": "Yangiliklar",
+        "language": "Til",
+        "services": "Xizmatlar",
+        "team": "Komanda",
+        "footer_text": "Jamal Buildings - bu modulli uy kompaniyasi uchun zamonaviy veb-sayt bo'lib, u uy rejalari, tugallangan loyihalar, mijozlar sharhlari va oson maslahat so'rovlarini namoyish etadi.",
+        "company": "Kompaniya",
+        "links": "Havolalar",
+        "social_networks": "Ijtimoiy tarmoqlar",
+        "calculator": "Kalkulyator",
+        "faq": "Ko'p so'raladigan savollar",
+        "contact": "Aloqa",
+        "contact_title": "Bepul konsultatsiyaga yoziling",
+        "contact_desc": "Raqamingizni qoldiring — mutaxassislarimiz siz bilan tezda bog‘lanadi.",
+        "submit": "Yuborish",
+        "name": "Ismingizni kiriting",
+        "phone": "Telefon raqamingizni kiriting",
+        "privacy": "Veb-saytda so'rov yuborish orqali siz shaxsiy ma'lumotlarni qayta ishlash shartlariga rozilik bildirasiz.",
+        "call_us": "Biz bilan bog'lanish",
+        "email": "Email",
+        "address": "Manzil",
+        "schedule": "Ish vaqti",
+        "project_detail_hint" : "Loyihaning umumiy ma'lumotlari va asosiy xususiyatlari.",
+        "discount":"{discount} mln so'm",
+        "current_area": "Joriy maydon",
+        "why": {
+            "title": "Nega",
+            "highligh": "Jamal Buildings?",
+            "desc": "Jamal Buildings ni tanlash sifat, innovatsiya va mijozlar qoniqishini anglatadi. Modulli uy sanoatida bizni ajratib turadigan bir nechta sabablar."
+        },
+        "project": {
+            "title": "Bizning so'ngi",
+            "highligh": "tugallangan loyihalar",
+            "desc": "Mijozlarimizga muvaffaqiyatli yetkazib bergan modulli uylarni ko'ring"
+        },
+        "plans": {
+            "title": "Uyingizning mukammal",
+            "highligh": "rejasini tanlang",
+            "desc": "Turmush tarzingiz va byudjetingizga mos keladigan turli xil tartib va ​​o'lchamlarni o'rganing."
+        },
+        "blogs": {
+            "title": "Jamal binolari",
+            "highligh": "haqida ma'lumot",
+            "desc": "Kompaniya yangiliklari, dizayn tendentsiyalari va o'sib borayotgan modulli uylar hamjamiyatimiz haqidagi yangiliklarni o'rganing."
+        },
+        "clients": {
+            "title": "Mijozlarimiz nima deyishadi",
+            "desc": "Orzularidagi uylari uchun Jamal Buildingsga ishongan oilalarning haqiqiy fikr-mulohazalari"
+        },
+        "request": {
+            "title": "Konsultatsiya",
+            "highligh": "olish",
+            "desc": "Keling, orzuingizdagi uyni muhokama qilaylik — bizning jamoamiz sizga to'g'ri rejani tanlashda va qurilishni boshlashda yordam berishga tayyor."
+        },
+        "about_us": {
+            "title": "Biz",
+            "highligh": "haqimizda",
+            "desc":"Biz sizning uyingiz va biznesingiz ehtiyojlari uchun ajoyib xizmat va sifatli mahsulotlarni taqdim etishga bag'ishlangan tajribali mutaxassislar jamoamiz."
+        },
+        "values": {
+            "title": "Qadriyalarimiz",
+            "desc": "Biz har bir jarayonda ishonchlilikni ta’minlaymiz, qarorlarimizni shaffoflik bilan oshkor etamiz va barcha vazifalarni eng samarali yo‘l bilan bajarishga intilamiz."
+        },
+        "get_in_touch": {
+            "title": "Biz bilan bog'laning",
+            "desc": "Sizga kerak bo'lgan har qanday savol yoki yordam bo'yicha yordam berishga tayyormiz. Jamoamiz bilan bog'laning, biz sizga imkon qadar tezroq javob beramiz."
+        },
+        "free_consultation": {
+            "title": "Bepul konsultatsiya oling.",
+            "desc": "Fikrlaringizni mutaxassislarimiz bilan muhokama qiling va shaxsiylashtirilgan uy rejasi va narx taklifini oling — mutlaqo bepul."
+        },
+        "ready_layout" : {
+            "title": "Tayyor rejalarni ko'ring.",
+            "desc" : "Har qanday o'lchamdagi va byudjetdagi oilalar uchun moslashtirilgan 30 dan ortiq modulli uy dizaynlarini ko'rib chiqing."
+        },
+        "start_today": {
+            "title": "Loyihangizni bugun boshlang.",
+            "desc": "Rejalashtirishdan tortib tugatishgacha bo'lgan barcha jarayonni jamoamizga tez, ishonchli va kafolatlangan holda bajarishga ruxsat bering."
+        },
+        "success": {
+            "title": "Muvaffaqiyatli",
+            "desc": "Muvaffaqiyatli yuborildi, opratorlar bog'lanadi"
+        },
+        "error": {
+            "title": "Muvaffaqiyatsiz",
+            "desc": "Yuborilmadi, qayta urinib ko'ring"
+        },
+        "contact_us": {
+            "title": "Biz har doim mijozlarimizga yordam berishni xohlaymiz",
+            "desc": "Sizga qulay bo'lgan har qanday usulda biz bilan bog'laning."
+        }
+
+    },
+    "actions": {
+        "get_in_touch": "Konsultatsiya olish",
+        "contact": "Bog'lanish",
+        "back": "Orqaga",
+        "download_pdf": "PDF ni yuklash",
+        "order":"Buyurtma berish"
+    },
+    "placeholders": {},
+    "validations": {
+        "required": "Bu maydon to'ldirilishi shart",
+        "phone": "Telefon raqamingiz formati noto'g'ri"
+    }
+}
