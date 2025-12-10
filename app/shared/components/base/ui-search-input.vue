@@ -35,8 +35,8 @@ const onClear = () => {
     </button>
 
     <ui-input
-      v-model="model"
       v-bind="$attrs"
+      v-model="model"
       :id="id"
       :placeholder="placeholder || $t('labels.search')"
       @keydown.enter="$emit('enter')"

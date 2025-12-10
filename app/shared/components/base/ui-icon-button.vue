@@ -44,8 +44,8 @@ const buttonAttrs = computed(() => {
 
 <template>
   <component
-    v-tooltip.bottom="{ content: label, strategy: 'fixed' }"
     v-bind="{ ...$attrs, ...buttonAttrs }"
+    v-tooltip.bottom="{ content: label, strategy: 'fixed' }"
     :is="buttonAttrs.is"
     :class="buttonClass"
     :disabled="disabled || loading"

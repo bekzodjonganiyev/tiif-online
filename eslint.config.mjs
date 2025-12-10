@@ -1,8 +1,8 @@
-import withNuxt from "./.nuxt/eslint.config.mjs"
 import unicorn from "eslint-plugin-unicorn"
 import prettier from "eslint-config-prettier"
 import pluginImport from "eslint-plugin-import"
 import boundaries from "eslint-plugin-boundaries"
+import withNuxt from "./.nuxt/eslint.config.mjs"
 
 export default withNuxt(
   prettier,
@@ -18,12 +18,13 @@ export default withNuxt(
       }
     },
     rules: {
-      "import/order": "off",
+      "import/order": "error",
       "import/no-duplicates": "off",
-      "vue/attributes-order": "off",
+      "vue/attributes-order": "error",
       "vue/require-default-prop": "off",
       "vue/no-multiple-template-root": "off",
       "unicorn/prevent-abbreviations": "off",
+      "@typescript-eslint/unified-signatures": "off",
       "@typescript-eslint/no-explicit-any": "off",
       "@typescript-eslint/no-empty-object-type": "off",
       "@typescript-eslint/no-unused-expressions": "off",

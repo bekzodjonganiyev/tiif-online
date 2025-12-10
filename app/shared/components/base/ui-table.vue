@@ -328,9 +328,9 @@ onMounted(async () => {
           <template v-for="(row, rowIdx) in tableRows" :key="rowIdx">
             <tr
               class="ui-table-row group"
+              :ref="(el: any) => onRowMounted(row, el)"
               :aria-rowindex="rowIdx"
               :class="getRowClass(row, rowIdx)"
-              :ref="(el: any) => onRowMounted(row, el)"
               @click="onRowClicked(row, rowIdx, $event)"
               @mouseover="onRowMouseover(row, rowIdx, $event)"
               @mouseout="onRowMouseout(row, rowIdx, $event)"
