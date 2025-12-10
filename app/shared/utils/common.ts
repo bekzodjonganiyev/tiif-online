@@ -1,3 +1,5 @@
+export const capitalize = (str: string): string => (str ? str.charAt(0).toUpperCase() + str.slice(1) : "")
+
 export function formatPhone(unformatted: string): string | undefined {
   if (!unformatted) return
   // Remove all non-digits (+ excluded)
@@ -19,4 +21,11 @@ export const secondsToHMS = (totalSeconds: number): { h: number; m: number; s: n
   const m = Math.floor((totalSeconds % 3600) / 60)
   const s = totalSeconds % 60
   return { h, m, s }
+}
+
+export const fullName = (n: string, sn: string, separator = " ") => {
+  const name: string = capitalize(n?.trim())
+  const surname: string = capitalize(sn?.trim())
+
+  return `${name}${separator}${surname}`.trim()
 }

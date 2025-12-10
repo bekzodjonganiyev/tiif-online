@@ -1,6 +1,6 @@
 declare module "#app" {
   interface RouteMeta {
-    public?: boolean
+    private?: boolean
     permissions?: string
   }
 }

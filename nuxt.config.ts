@@ -15,7 +15,18 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ["@nuxt/icon", "@nuxt/image", "@nuxt/eslint", "nuxt-swiper", "@nuxt/fonts", "nuxt-aos", "@nuxtjs/i18n"],
+  modules: [
+    "@nuxt/icon",
+    "@nuxt/image",
+    "@nuxt/eslint",
+    "nuxt-swiper",
+    "@nuxt/fonts",
+    "nuxt-aos",
+    "@nuxtjs/i18n",
+    "@vueuse/nuxt",
+    "@pinia/nuxt",
+    "vue-sonner/nuxt"
+  ],
 
   app: {
     pageTransition: { name: "fade", mode: "out-in" },
@@ -23,14 +34,16 @@ export default defineNuxtConfig({
     head: {
       charset: "utf-8",
       viewport: "width=device-width, initial-scale=1",
-      title: "Tiff online",
+      title: "Bosh sahifa",
+      titleTemplate: "%s | Tiff online",
       link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" }]
     }
   },
 
   routeRules: {
     "/gateway/**": { proxy: process.env.NUXT_API_URL },
-    "/admin/**": { ssr: false }
+    "/admin/**": { ssr: false },
+    "/auth/**": { ssr: false }
   },
 
   runtimeConfig: {
@@ -67,28 +80,29 @@ export default defineNuxtConfig({
     langDir: "app/locales",
     restructureDir: "",
     defaultLocale: "en",
+    strategy: "no_prefix",
     locales: [
-      // {
-      //   code: "en",
-      //   iso: "en",
-      //   file: "en.json",
-      //   name: "English",
-      //   icon: "fig:uk"
-      // },
       {
-        code: "uz",
-        iso: "uz",
-        file: "uz.json",
-        name: "O'zbekcha",
-        icon: "fig:uz"
-      },
-      {
-        code: "ru",
-        iso: "ru",
-        file: "ru.json",
-        name: "Русский",
-        icon: "fig:ru"
+        code: "en",
+        iso: "en",
+        file: "en.json",
+        name: "English",
+        icon: "fig:uk"
       }
+      // {
+      //   code: "uz",
+      //   iso: "uz",
+      //   file: "uz.json",
+      //   name: "O'zbekcha",
+      //   icon: "fig:uz"
+      // },
+      // {
+      //   code: "ru",
+      //   iso: "ru",
+      //   file: "ru.json",
+      //   name: "Русский",
+      //   icon: "fig:ru"
+      // }
     ],
 
     detectBrowserLanguage: {

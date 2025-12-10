@@ -3,7 +3,7 @@ interface Role {
   description: string
 }
 
-interface ISessionProfile {
+interface ISessionUser {
   id: number
   name: string
   surname: any

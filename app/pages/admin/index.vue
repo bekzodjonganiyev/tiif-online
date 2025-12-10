@@ -2,7 +2,7 @@
 import { type ApexOptions } from "apexcharts"
 
 definePageMeta({
-  public: false,
+  private: true,
   middleware: ["auth"]
 })
 
