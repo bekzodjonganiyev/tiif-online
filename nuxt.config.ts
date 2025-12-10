@@ -6,7 +6,7 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
-  css: ["~/shared/assets/css/main.css", "./public/fonts/index.css"],
+  css: ["~/shared/assets/css/index.css", "./public/fonts/index.css"],
 
   postcss: {
     plugins: {
@@ -42,7 +42,7 @@ export default defineNuxtConfig({
   components: [
     {
       path: "~/shared/components",
-      pathPrefix: false,
+      pathPrefix: false
     }
   ],
 

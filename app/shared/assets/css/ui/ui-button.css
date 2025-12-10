@@ -247,7 +247,7 @@
 /* Flat */
 .ui-button-flat {
   &.ui-button-primary {
-    @apply bg-primary-50 text-primary-600 hover:bg-primary-100/70;
+    @apply bg-primary-600 bg-opacity-10 text-primary-600 hover:bg-opacity-20;
   }
 
   &.ui-button-secondary {

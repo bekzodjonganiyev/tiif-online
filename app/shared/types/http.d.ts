@@ -1,29 +1,23 @@
-interface IResult {
-  code: string
-  description: string
-}
+import type { AxiosRequestConfig } from "axios"
 
-interface IPagination {
-  current_page: number
-  last_page: number
-  per_page: number
-  total: number
-}
+export {}
 
-interface IResponse<T> {
-  data: T
-  pagination?: IPagination
-  errors?: any
-  status: string
-  message: string
-}
+declare module "axios" {
+  interface AxiosInstance {
+    $request<T = any>(config: AxiosRequestConfig): Promise<T>
 
-type ResponseContainer<T = any> = IResponse<T>
-type AsyncResponseContainer<T = any> = Promise<IResponse<T>>
+    $get<T = any>(url: string, config?: AxiosRequestConfig): Promise<T>
 
-interface PaginationParams {
-  current_page: number
-  last_page: number
-  per_page: number
-  total: number
+    $delete<T = any>(url: string, config?: AxiosRequestConfig): Promise<T>
+
+    $head<T = any>(url: string, config?: AxiosRequestConfig): Promise<T>
+
+    $options<T = any>(url: string, config?: AxiosRequestConfig): Promise<T>
+
+    $post<T = any>(url: string, data?: any, config?: AxiosRequestConfig): Promise<T>
+
+    $put<T = any>(url: string, data?: any, config?: AxiosRequestConfig): Promise<T>
+
+    $patch<T = any>(url: string, data?: any, config?: AxiosRequestConfig): Promise<T>
+  }
 }

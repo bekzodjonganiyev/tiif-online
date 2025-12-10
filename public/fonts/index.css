@@ -1,80 +1,80 @@
 /* SF Pro Display - 900 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYBLACKITALIC.woff2") format("woff2");
-    font-weight: 900;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYBLACKITALIC.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* SF Pro Display - 700 Normal */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYBOLD.woff2") format("woff2");
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYBOLD.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* SF Pro Display - 800 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYHEAVYITALIC.woff2") format("woff2");
-    font-weight: 800;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYHEAVYITALIC.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* SF Pro Display - 300 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYLIGHTITALIC.woff2") format("woff2");
-    font-weight: 300;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYLIGHTITALIC.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* SF Pro Display - 500 Normal */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYMEDIUM.woff2") format("woff2");
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYMEDIUM.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* SF Pro Display - 400 Normal */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYREGULAR.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYREGULAR.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* SF Pro Display - 600 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYSEMIBOLDITALIC.woff2") format("woff2");
-    font-weight: 600;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYSEMIBOLDITALIC.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* SF Pro Display - 200 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYTHINITALIC.woff2") format("woff2");
-    font-weight: 200;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYTHINITALIC.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* SF Pro Display - 100 Italic */
 @font-face {
-    font-family: "SF Pro Display";
-    src: url("/fonts/SFPRODISPLAYULTRALIGHTITALIC.woff2") format("woff2");
-    font-weight: 100;
-    font-style: italic;
-    font-display: swap;
+  font-family: "SF Pro Display";
+  src: url("/fonts/SFPRODISPLAYULTRALIGHTITALIC.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
 }

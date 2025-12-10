@@ -1,5 +1,4 @@
-<script setup lang="ts">
-</script>
+<script setup lang="ts"></script>
 
 <template>
   <div class="flex min-h-screen flex-col overflow-hidden">
@@ -10,6 +9,5 @@
     </main>
 
     <footer></footer>
-
   </div>
 </template>

@@ -34,11 +34,8 @@ export default <Partial<Config>>{
       fontFamily: {
         sans: ["SF Pro Display", "sans-serif"]
       },
-      borderColor: {
-        line: "var(--border-line)"
-      },
-      backgroundColor: {
-        section: "var(--bg-section)"
+      screens: {
+        "3xl": "1920px"
       }
     },
     container: {

@@ -1,110 +1,110 @@
 {
-    "labels": {
-        "home": "Home",
-        "about": "About Us",
-        "completed_projects": "Completed Projects",
-        "ready_plans": "Ready Plans",
-        "news": "News",
-        "language": "Language",
-        "services": "Services",
-        "team": "Team",
-        "footer_text": "Jamal Buildings is a modern website for a modular home company showcasing home plans, completed projects, client reviews, and easy consultation requests.",
-        "company": "Company",
-        "links": "Links",
-        "social_networks": "Social Networks",
-        "calculator": "Calculator",
-        "faq": "Frequently Asked Questions",
-        "contact": "Contact",
-        "contact_title": "Book a Free Consultation",
-        "contact_desc": "Leave your phone number — our specialists will contact you shortly.",
-        "submit": "Submit",
-        "name": "Enter your name",
-        "phone": "Enter your phone number",
-        "privacy": "By submitting a request on the website, you agree to the terms of personal data processing.",
-        "call_us": "Call us",
-        "email": "Email",
-        "address": "Address",
-        "schedule": "Schedule",
-        "project_detail_hint" : "General information about the model and key features.",
-        "discount":"{discount} million soum",
-        "current_area": "Current area",
-        "why": {
-            "title": "Why",
-            "highligh": "Jamal Buildings?",
-            "desc": "Choosing Jamal Buildings means choosing quality, innovation, and customer satisfaction. Here are a few reasons why we stand out in the modular home industry."
-        },
-        "project": {
-            "title": "Our latest",
-            "highligh": "completed projects",
-            "desc": "Explore the modular homes we have successfully delivered to our clients."
-        },
-        "plans": {
-            "title": "Choose the perfect",
-            "highligh": "home plan",
-            "desc": "Discover various layouts and sizes that fit your lifestyle and budget."
-        },
-        "blogs": {
-            "title": "Insights about",
-            "highligh": "Jamal Buildings",
-            "desc": "Explore company updates, design trends, and news from our growing modular homes community."
-        },
-        "clients": {
-            "title": "What our clients say",
-            "desc": "Real feedback from families who trusted Jamal Buildings to build their dream home."
-        },
-        "request": {
-            "title": "Get a",
-            "highligh": "consultation",
-            "desc": "Let’s discuss your dream home — our team is ready to help you choose the right plan and start the construction process."
-        },
-        "about_us": {
-            "title": "About",
-            "highligh": "us",
-            "desc": "We are a team of skilled professionals dedicated to delivering excellent service and high-quality products for your home and business needs."
-        },
-        "values": {
-            "title": "Our values",
-            "desc": "We ensure reliability at every stage, act transparently, and strive to complete tasks in the most efficient way."
-        },
-        "get_in_touch": {
-            "title": "Get in touch",
-            "desc": "We’re here to help you with any questions or support you may need. Contact our team — we’ll get back to you as soon as possible."
-        },
-        "free_consultation": {
-            "title": "Get a free consultation.",
-            "desc": "Discuss your ideas with our experts and receive a personalized home plan and price estimate — completely free."
-        },
-        "ready_layout": {
-            "title": "Explore ready plans.",
-            "desc": "Browse over 30 modular home designs tailored for families of any size and budget."
-        },
-        "start_today": {
-            "title": "Start your project today.",
-            "desc": "Let our team handle the entire process — from planning to completion — quickly, reliably, and with guaranteed quality."
-        },
-        "success": {
-            "title": "Success",
-            "desc": "Submitted successfully, operators will contact you"
-        },
-        "error": {
-            "title": "Unsuccessful",
-            "desc": "Not submitted, try again"
-        },
-        "contact_us": {
-            "title": "We're always ready to help",
-            "desc": "Contact us via any convenient method."
-        }
+  "labels": {
+    "home": "Home",
+    "about": "About Us",
+    "completed_projects": "Completed Projects",
+    "ready_plans": "Ready Plans",
+    "news": "News",
+    "language": "Language",
+    "services": "Services",
+    "team": "Team",
+    "footer_text": "Jamal Buildings is a modern website for a modular home company showcasing home plans, completed projects, client reviews, and easy consultation requests.",
+    "company": "Company",
+    "links": "Links",
+    "social_networks": "Social Networks",
+    "calculator": "Calculator",
+    "faq": "Frequently Asked Questions",
+    "contact": "Contact",
+    "contact_title": "Book a Free Consultation",
+    "contact_desc": "Leave your phone number — our specialists will contact you shortly.",
+    "submit": "Submit",
+    "name": "Enter your name",
+    "phone": "Enter your phone number",
+    "privacy": "By submitting a request on the website, you agree to the terms of personal data processing.",
+    "call_us": "Call us",
+    "email": "Email",
+    "address": "Address",
+    "schedule": "Schedule",
+    "project_detail_hint": "General information about the model and key features.",
+    "discount": "{discount} million soum",
+    "current_area": "Current area",
+    "why": {
+      "title": "Why",
+      "highligh": "Jamal Buildings?",
+      "desc": "Choosing Jamal Buildings means choosing quality, innovation, and customer satisfaction. Here are a few reasons why we stand out in the modular home industry."
     },
-    "actions": {
-        "get_in_touch": "Get consultation",
-        "contact": "Contact",
-        "back": "Back",
-        "download_pdf": "Download PDF",
-        "order":"Order"
+    "project": {
+      "title": "Our latest",
+      "highligh": "completed projects",
+      "desc": "Explore the modular homes we have successfully delivered to our clients."
     },
-    "placeholders": {},
-    "validations": {
-        "required": "This field is required",
-        "phone": "Phone number format is incorrect"
+    "plans": {
+      "title": "Choose the perfect",
+      "highligh": "home plan",
+      "desc": "Discover various layouts and sizes that fit your lifestyle and budget."
+    },
+    "blogs": {
+      "title": "Insights about",
+      "highligh": "Jamal Buildings",
+      "desc": "Explore company updates, design trends, and news from our growing modular homes community."
+    },
+    "clients": {
+      "title": "What our clients say",
+      "desc": "Real feedback from families who trusted Jamal Buildings to build their dream home."
+    },
+    "request": {
+      "title": "Get a",
+      "highligh": "consultation",
+      "desc": "Let’s discuss your dream home — our team is ready to help you choose the right plan and start the construction process."
+    },
+    "about_us": {
+      "title": "About",
+      "highligh": "us",
+      "desc": "We are a team of skilled professionals dedicated to delivering excellent service and high-quality products for your home and business needs."
+    },
+    "values": {
+      "title": "Our values",
+      "desc": "We ensure reliability at every stage, act transparently, and strive to complete tasks in the most efficient way."
+    },
+    "get_in_touch": {
+      "title": "Get in touch",
+      "desc": "We’re here to help you with any questions or support you may need. Contact our team — we’ll get back to you as soon as possible."
+    },
+    "free_consultation": {
+      "title": "Get a free consultation.",
+      "desc": "Discuss your ideas with our experts and receive a personalized home plan and price estimate — completely free."
+    },
+    "ready_layout": {
+      "title": "Explore ready plans.",
+      "desc": "Browse over 30 modular home designs tailored for families of any size and budget."
+    },
+    "start_today": {
+      "title": "Start your project today.",
+      "desc": "Let our team handle the entire process — from planning to completion — quickly, reliably, and with guaranteed quality."
+    },
+    "success": {
+      "title": "Success",
+      "desc": "Submitted successfully, operators will contact you"
+    },
+    "error": {
+      "title": "Unsuccessful",
+      "desc": "Not submitted, try again"
+    },
+    "contact_us": {
+      "title": "We're always ready to help",
+      "desc": "Contact us via any convenient method."
     }
+  },
+  "actions": {
+    "get_in_touch": "Get consultation",
+    "contact": "Contact",
+    "back": "Back",
+    "download_pdf": "Download PDF",
+    "order": "Order"
+  },
+  "placeholders": {},
+  "validations": {
+    "required": "This field is required",
+    "phone": "Phone number format is incorrect"
+  }
 }

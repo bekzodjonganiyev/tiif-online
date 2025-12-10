@@ -1,11 +1,8 @@
 .ui-modal {
-  @apply pointer-events-auto relative z-[1004] mx-auto my-0 w-full overflow-auto rounded-t-lg bg-white dark:bg-gray-900 sm:rounded-xl;
+  @apply pointer-events-auto relative z-[1004] mx-auto my-0 w-full overflow-auto rounded-t-lg bg-white sm:rounded-xl dark:bg-gray-900;
 }
 
 /* Size */
-.ui-modal-xs {
-  @apply sm:max-w-[480px];
-}
 .ui-modal-sm {
   @apply sm:max-w-[640px];
 }
@@ -59,7 +56,7 @@
 }
 
 .ui-modal-footer {
-  @apply flex flex-shrink-0 flex-col-reverse items-center justify-end gap-3 border-t p-4 dark:border-gray-800 sm:flex-row;
+  @apply flex flex-shrink-0 flex-col-reverse items-center justify-end gap-3 border-t p-4 sm:flex-row dark:border-gray-800;
 
   & > * {
     @apply w-full sm:w-auto;
