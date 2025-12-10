@@ -1,3 +1,4 @@
 // App
-export { default as AppSidebar } from "./app-sidebar.vue"
+export { default as AdminSidebar } from "./admin-sidebar.vue"
+export { default as AdminHeader } from "./admin-header.vue"
 export { default as AppError } from "./app-error.vue"
