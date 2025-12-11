@@ -14,12 +14,12 @@ export const useModal = () => {
     if (modalStore.value.has(id)) modalStore.value.delete(id)
   }
 
-  const show = (id: string, args?: any) => {
+  const show = <Key extends keyof IModal>(id: Key, args?: IModal[Key]) => {
     const modal = getModal(id)
     if (modal && modal?.show) modal.show(args)
   }
 
-  const hide = (id: string) => {
+  const hide = <Key extends keyof IModal>(id: Key) => {
     const modal = getModal(id)
     if (modal && modal?.hide) modal.hide()
   }

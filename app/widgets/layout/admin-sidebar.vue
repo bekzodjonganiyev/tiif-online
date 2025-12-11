@@ -1,8 +1,11 @@
 <script setup lang="ts">
+import { SidebarMenu } from "vue-sidebar-menu"
 import { breakpointsTailwind } from "@vueuse/core"
 import type { SidebarItem } from "vue-sidebar-menu"
 
-import { SidebarMenu } from "vue-sidebar-menu"
+import LogoSymbol from "@/shared/assets/icons/svg/logo-symbol.svg"
+import LogoText from "@/shared/assets/icons/svg/logo-text.svg"
+
 import { useLayoutStore } from "@/modules/layout"
 import type { SidebarMenuList } from "@/modules/layout"
 
@@ -19,28 +22,13 @@ const isCollapsed = ref(store.sidebarIsCollapsed || false)
 const menu = computed<SidebarMenuList>(() => [
   {
     title: t("labels.dashboard"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:dashboard" } },
     href: localePath("/admin")
   },
   {
-    title: t("labels.measurements"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:notebook" } },
-    href: localePath("/admin/measurements")
-  },
-  {
-    title: t("labels.countries"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:notebook" } },
-    href: localePath("/admin/countries")
-  },
-  {
-    title: t("labels.regions"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:notebook" } },
-    href: localePath("/admin/regions")
-  },
-  {
-    title: t("labels.banks"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:notebook" } },
-    href: localePath("/admin/banks")
+    title: t("labels.session"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:user" } },
+    href: localePath("/admin/session")
   }
 ])
 
@@ -86,18 +74,10 @@ watch(isLaptop, (value) => {
         @item-click="onItemClick"
       >
         <template #header>
-          <div class="app-sidebar-header h-[61px]">
-            <nuxt-link-locale class="flex shrink-0 items-center" to="/">
-              <span class="font-mono text-[39px] font-bold uppercase leading-none">D</span>
-              <span class="font-mono text-[39px] font-bold uppercase leading-none text-primary-600">M</span>
-
-              <div
-                v-if="!isCollapsed"
-                class="ml-3 flex flex-col justify-start font-mono text-xl font-semibold uppercase italic"
-              >
-                <span class="leading-none">Data</span>
-                <span class="text-xs leading-none text-primary-600">Miit</span>
-              </div>
+          <div class="app-sidebar-header h-[61px] bg-slate-100">
+            <nuxt-link-locale class="flex shrink-0 items-center gap-2" to="/">
+              <logo-symbol class="transition-transform duration-300" :class="{ 'translate-x-[5px]': isCollapsed }" />
+              <logo-text v-if="!isCollapsed" />
             </nuxt-link-locale>
           </div>
         </template>

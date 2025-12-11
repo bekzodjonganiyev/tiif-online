@@ -1,5 +1,17 @@
 import Swal from "sweetalert2/dist/sweetalert2.js"
 import type { SweetAlertOptions, SweetAlertResult } from "sweetalert2"
+import { cyan, blue, teal, amber, rose, sky, zinc } from "tailwindcss/colors"
+
+const COLORS = {
+  primary: cyan,
+  secondary: zinc,
+  success: teal,
+  warning: amber,
+  danger: rose,
+  info: sky,
+  gray: zinc,
+  blue: blue
+}
 
 const alertOptions: SweetAlertOptions = {
   customClass: {

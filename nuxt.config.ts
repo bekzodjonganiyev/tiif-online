@@ -6,7 +6,12 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
-  css: ["~/shared/assets/css/index.css", "./public/fonts/index.css"],
+  css: [
+    "floating-vue/dist/style.css",
+    "@vuepic/vue-datepicker/dist/main.css",
+    "~/shared/assets/css/index.css",
+    "./public/fonts/index.css"
+  ],
 
   postcss: {
     plugins: {
@@ -60,7 +65,7 @@ export default defineNuxtConfig({
   ],
 
   imports: {
-    dirs: ["~/shared/utils", "~/shared/composables"]
+    dirs: ["~/shared/utils", "~/shared/composables", "~/shared/stores"]
   },
 
   vite: {
@@ -89,20 +94,6 @@ export default defineNuxtConfig({
         name: "English",
         icon: "fig:uk"
       }
-      // {
-      //   code: "uz",
-      //   iso: "uz",
-      //   file: "uz.json",
-      //   name: "O'zbekcha",
-      //   icon: "fig:uz"
-      // },
-      // {
-      //   code: "ru",
-      //   iso: "ru",
-      //   file: "ru.json",
-      //   name: "Русский",
-      //   icon: "fig:ru"
-      // }
     ],
 
     detectBrowserLanguage: {
