@@ -91,15 +91,13 @@ watch(isLaptop, (value) => {
               <span class="font-mono text-[39px] font-bold uppercase leading-none">D</span>
               <span class="font-mono text-[39px] font-bold uppercase leading-none text-primary-600">M</span>
 
-              <transition name="fade">
-                <div
-                  v-if="!isCollapsed"
-                  class="ml-3 flex flex-col justify-start font-mono text-xl font-semibold uppercase italic"
-                >
-                  <span class="leading-none">Data</span>
-                  <span class="text-xs leading-none text-primary-600">Miit</span>
-                </div>
-              </transition>
+              <div
+                v-if="!isCollapsed"
+                class="ml-3 flex flex-col justify-start font-mono text-xl font-semibold uppercase italic"
+              >
+                <span class="leading-none">Data</span>
+                <span class="text-xs leading-none text-primary-600">Miit</span>
+              </div>
             </nuxt-link-locale>
           </div>
         </template>

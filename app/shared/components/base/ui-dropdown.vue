@@ -18,8 +18,8 @@ export interface IProps {
 }
 
 export interface IEmits {
-  (event: "show"): void
-  (event: "hide"): void
+  (e: "show"): void
+  (e: "hide"): void
 }
 
 const props = withDefaults(defineProps<IProps>(), {

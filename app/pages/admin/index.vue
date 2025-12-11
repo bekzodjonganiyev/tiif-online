@@ -3,8 +3,8 @@ import { type ApexOptions } from "apexcharts"
 
 definePageMeta({
   layout: "admin",
-  private: true
-  // middleware: ["auth"]
+  private: true,
+  middleware: ["auth"]
 })
 
 const { t } = useI18n()

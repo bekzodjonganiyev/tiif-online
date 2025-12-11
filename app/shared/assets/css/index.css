@@ -1,6 +1,7 @@
 @import "layout";
 @import "plugins";
 @import "ui";
+@import "utils/";
 
 @tailwind base;
 @tailwind components;
@@ -8,10 +9,6 @@
 
 @plugin "@tailwindcss/typography";
 
-:root {
-  --border-line: #99a0ae3d;
-  --bg-section: #f5f7fa;
-}
 
 html {
   scrollbar-gutter: stable !important;
