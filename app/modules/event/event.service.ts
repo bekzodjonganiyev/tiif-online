@@ -33,7 +33,6 @@ export const useEventService = () => {
     api
       .getEvent(id)
       .then((res) => {
-        console.log(res)
         form.value = new EventDTO(res.data)
       })
       .finally(() => (loading.value = false))

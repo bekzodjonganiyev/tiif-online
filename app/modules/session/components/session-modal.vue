@@ -45,7 +45,7 @@ const onBeforeShow = (id?: number) => {
 <template>
   <ui-modal
     id="session"
-    size="md"
+    size="sm"
     :loading="loading"
     :label="label"
     :close-on-backdrop="false"

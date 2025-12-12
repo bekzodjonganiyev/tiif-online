@@ -28,7 +28,19 @@
     "email": "Email",
     "password": "Password",
     "direction": "Directions",
-    "direction_title": "Direction Title"
+    "direction_title": "Direction Title",
+    "type_title": "Category Title",
+    "payment_required": "Payment Required",
+    "cv_required": "CV Required",
+    "accreditation_required": "Accreditation Required",
+    "session_required": "Session Required",
+    "show_in_register": "Show in Register",
+    "yes": "Yes",
+    "no": "No",
+    "category": "Categories",
+    "category_icon": "Category icon",
+    "category_title": "Category title"
+
   },
   "actions": {
     "get_in_touch": "Get consultation",
@@ -43,7 +55,10 @@
     "delete": "Delete",
     "view": "View",
     "sign_out": "Sign Out",
-    "sign_in": "Sign In"
+    "sign_in": "Sign In",
+    "upload": "Upload",
+    "change": "Change",
+    "remove": "Remove"
   },
   "placeholders": {
     "search": "Type to search...",

@@ -39,7 +39,6 @@ const cols = computed<ITableCol<IDirection>[]>(() => [
 
 const showDirectionModal = () => {
   modal.show("direction")
-  console.log("OKA")
 }
 
 onMounted(() => service.getDirectionList())

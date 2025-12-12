@@ -19,7 +19,6 @@ export class SessionDTO {
 
   constructor(data?: ISession) {
     if (data) {
-      console.log(data)
       this.id = data.id
       this.title = data.title
       this.date = data.date

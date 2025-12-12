@@ -33,7 +33,6 @@ export const useDirectionService = () => {
     api
       .getDirection(id)
       .then((res) => {
-        console.log(res)
         form.value = new DirectionDTO(res.data)
       })
       .finally(() => (loading.value = false))

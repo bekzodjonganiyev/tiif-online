@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Logo from "~/shared/assets/icons/svg/logo.svg"
-import { AdminThemeSwitcher } from "@/modules/layout"
+// import { AdminThemeSwitcher } from "@/modules/layout"
 
 interface IProps {
   heading: string
@@ -18,7 +18,7 @@ defineProps<IProps>()
           <logo class="h-28 w-28" />
         </nuxt-link-locale>
 
-        <admin-theme-switcher class="ml-auto" />
+        <!-- <admin-theme-switcher class="ml-auto" /> -->
       </div>
 
       <h1 class="mb-2 text-2xl font-bold md:text-3xl">{{ heading }}</h1>

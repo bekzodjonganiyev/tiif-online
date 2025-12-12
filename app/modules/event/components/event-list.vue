@@ -58,7 +58,6 @@ const cols = computed<ITableCol<IEventList>[]>(() => [
 
 const showEventModal = () => {
   modal.show("event")
-  console.log("OKA")
 }
 
 onMounted(() => service.getEvents())

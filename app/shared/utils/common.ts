@@ -29,3 +29,12 @@ export const fullName = (n: string, sn: string, separator = " ") => {
 
   return `${name}${separator}${surname}`.trim()
 }
+
+export const readFileAsync = (file: File): Promise<string> => {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result as string)
+    reader.onerror = reject
+    reader.readAsDataURL(file)
+  })
+}

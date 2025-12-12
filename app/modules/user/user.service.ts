@@ -11,7 +11,6 @@ export const useUserService = () => {
       $session.user.value = data
       $session.loaded.value = true
     } catch (error: any) {
-      console.log(error)
       const statusList = [401, 403, 502]
 
       if (statusList.includes(error?.status)) {

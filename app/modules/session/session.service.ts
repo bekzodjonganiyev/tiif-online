@@ -33,7 +33,6 @@ export const useSessionService = () => {
     api
       .getSession(id)
       .then((res) => {
-        console.log(res)
         form.value = new SessionDTO(res.data)
       })
       .finally(() => (loading.value = false))
