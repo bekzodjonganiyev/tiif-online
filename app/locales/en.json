@@ -26,7 +26,9 @@
     "profile": "Profile",
     "sign_in": "Sign In",
     "email": "Email",
-    "password": "Password"
+    "password": "Password",
+    "direction": "Directions",
+    "direction_title": "Direction Title"
   },
   "actions": {
     "get_in_touch": "Get consultation",
@@ -60,6 +62,5 @@
     "save_success": "Saved successfully",
     "save_error": "Error saving data",
     "welcome_message": "Welcome back! Please sign in to your account."
-  
   }
 }

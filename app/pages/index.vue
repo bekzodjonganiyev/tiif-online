@@ -1,31 +1,14 @@
 <script setup lang="ts">
+import Image from "../../public/images/Main.png"
+
 definePageMeta({
   layout: "default"
 })
 </script>
 
 <template>
-  <div class="container grid h-full w-full place-items-center border">
-    Tiff online landing
-    <UiDropdown>
-      <div>trigger</div>
-      <template #body>
-        <ui-dropdown-item
-          icon-name="lucide:user-round"
-          icon-class="text-lg"
-          to="/admin/settings/user"
-          :label="$t('labels.user')"
-        />
-
-        <hr class="dark:border-gray-800" />
-
-        <ui-dropdown-item
-          color="danger"
-          icon-name="lucide:log-out"
-          icon-class="text-lg"
-          :label="$t('actions.sign_out')"
-        />
-      </template>
-    </UiDropdown>
+  <div class="relative grid h-full w-full place-items-center border">
+    <ui-button class="absolute right-1/4 top-5 w-28 translate-x-4" to="/admin" rounded color="white">Admin</ui-button>
+    <img alt="Main Image" :src="Image" />
   </div>
 </template>
