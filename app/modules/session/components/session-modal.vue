@@ -53,7 +53,6 @@ const onBeforeShow = (id?: number) => {
     @hide="onHide"
   >
     <div class="grid gap-4 p-4">
-      {{ form }}
       <ui-form-group v-bind="hasError('title')" required :label="$t('labels.session_title')">
         <ui-input v-model="form.title" :placeholder="$t('labels.session_title')" />
       </ui-form-group>

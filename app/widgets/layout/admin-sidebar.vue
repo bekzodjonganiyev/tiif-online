@@ -29,6 +29,11 @@ const menu = computed<SidebarMenuList>(() => [
     title: t("labels.session"),
     icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:user" } },
     href: localePath("/admin/session")
+  },
+  {
+    title: t("labels.event"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar" } },
+    href: localePath("/admin/event")
   }
 ])
 

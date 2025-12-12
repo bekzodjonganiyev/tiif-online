@@ -1,6 +1,7 @@
 <script setup lang="ts">
+type Key = keyof IModal
 interface Props {
-  id: string | number
+  id: Key
   size?: "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "full"
   label?: string
   description?: string

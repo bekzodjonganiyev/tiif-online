@@ -30,7 +30,7 @@ const onSubmit = async () => {
           <icon class="ml-1 text-lg text-gray-400" name="lucide:mail" />
         </template>
 
-        <ui-input v-model="form.email" autofocus tabindex="1" :id :placeholder="$t('placeholders.enter_email')" />
+        <ui-input v-model="form.email" autofocus tabindex="1" :id :placeholder="$t('placeholders.email')" />
       </ui-input-group>
     </ui-form-group>
 
@@ -40,7 +40,7 @@ const onSubmit = async () => {
           <icon class="ml-0.5 text-lg text-gray-400" name="lucide:lock" />
         </template>
 
-        <ui-password-input v-model="form.password" tabindex="2" :id :placeholder="$t('placeholders.enter_password')" />
+        <ui-password-input v-model="form.password" tabindex="2" :id :placeholder="$t('placeholders.password')" />
       </ui-input-group>
     </ui-form-group>
 

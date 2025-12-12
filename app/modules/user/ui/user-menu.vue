@@ -26,7 +26,7 @@ const onSignOut = () => confirmSignOut().then(() => $session.clear())
         icon-name="lucide:user-round"
         icon-class="text-lg"
         to="/admin/settings/user"
-        :label="$t('labels.user')"
+        :label="$t('labels.profile')"
       />
 
       <hr class="dark:border-gray-800" />

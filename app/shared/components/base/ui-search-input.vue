@@ -38,7 +38,7 @@ const onClear = () => {
       v-bind="$attrs"
       v-model="model"
       :id="id"
-      :placeholder="placeholder || $t('labels.search')"
+      :placeholder="placeholder || $t('placeholders.search')"
       @keydown.enter="$emit('enter')"
     />
   </div>

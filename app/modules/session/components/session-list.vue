@@ -13,17 +13,17 @@ const { loading, items, params } = storeToRefs(store)
 const cols = computed<ITableCol<ISession>[]>(() => [
   {
     name: "id",
-    label: t("thead.sequence"),
+    label: t("labels.sequence"),
     width: "40px",
     dataClass: "text-center"
   },
   {
     name: "title",
-    label: t("labels.title")
+    label: t("labels.session_title")
   },
   {
     name: "date",
-    label: t("labels.date")
+    label: t("labels.session_date")
   },
   {
     name: "status",
@@ -31,7 +31,7 @@ const cols = computed<ITableCol<ISession>[]>(() => [
   },
   {
     name: "actions",
-    label: t("thead.actions"),
+    label: t("labels.actions"),
     labelClass: "justify-end",
     headClass: "right-0",
     dataClass: "right-0",
