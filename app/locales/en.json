@@ -39,8 +39,17 @@
     "no": "No",
     "category": "Categories",
     "category_icon": "Category icon",
-    "category_title": "Category title"
-
+    "category_title": "Category title",
+    "post_title": "Post Title",
+    "image": "Featured Image",
+    "post_body": "Post Content / Body",
+    "meta_description": "Meta Description",
+    "meta_keywords": "Meta Keywords",
+    "preview": "Image Preview",
+    "views": "Views",
+    "date_published": "Date Published",
+    "post": "Posts",
+    "post_image": "Post Image"
   },
   "actions": {
     "get_in_touch": "Get consultation",

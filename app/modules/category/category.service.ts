@@ -17,7 +17,15 @@ export const useCategoryService = () => {
     store.loading = true
     api
       .getCategoryList(params)
-      .then(({ data }) => (store.items = data))
+      .then(({ data /*pagination*/ }) => {
+        store.items = data
+
+        // if (pagination) {
+        //   store.params.total = pagination.total
+        //   store.params.page = pagination.current_page
+        //   store.params.per_page = pagination.per_page
+        // }
+      })
       .finally(() => (store.loading = false))
   }
 

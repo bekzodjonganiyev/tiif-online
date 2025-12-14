@@ -7,7 +7,7 @@ import { useSessionService } from "../session.service"
 const { t } = useI18n()
 const { required } = useRule()
 
-const { saveSession, getSession } = useSessionService()
+const service = useSessionService()
 
 const editing = ref(false)
 const loading = ref(false)
@@ -31,13 +31,13 @@ const onHide = () => {
 
 const onSave = async () => {
   const isValid = await vuelidate.value.$validate()
-  if (isValid) saveSession(form, loading)
+  if (isValid) service.saveSession(form, loading)
 }
 
 const onBeforeShow = (id?: number) => {
   if (id) {
     editing.value = true
-    getSession(id, form, loading)
+    service.getSession(id, form, loading)
   }
 }
 </script>

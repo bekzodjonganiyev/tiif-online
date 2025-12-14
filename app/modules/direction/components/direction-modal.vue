@@ -5,7 +5,7 @@ import { useDirectionService } from "../direction.service"
 const { t } = useI18n()
 const { required, requiredIf } = useRule()
 
-const { saveDirection, getDirection } = useDirectionService()
+const service = useDirectionService()
 
 const editing = ref(false)
 const loading = ref(false)
@@ -23,7 +23,7 @@ const { hasError, vuelidate } = useValidate(form, rules)
 const onBeforeShow = (id?: number) => {
   if (id) {
     editing.value = true
-    getDirection(id, form, loading)
+    service.getDirection(id, form, loading)
   }
 }
 
@@ -36,7 +36,7 @@ const onHide = () => {
 
 const onSave = async () => {
   const isValid = await vuelidate.value.$validate()
-  if (isValid) saveDirection(form, loading)
+  if (isValid) service.saveDirection(form, loading)
 }
 </script>
 

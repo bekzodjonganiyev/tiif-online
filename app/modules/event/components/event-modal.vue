@@ -6,7 +6,8 @@ import { useEventService } from "@/modules/event"
 
 const { t } = useI18n()
 const { required, numeric, minValue } = useRule()
-const { saveEvent, getEvent } = useEventService()
+
+const service = useEventService()
 
 const editing = ref(false)
 const loading = ref(false)
@@ -32,7 +33,7 @@ const { hasError, vuelidate } = useValidate(form, rules)
 const onBeforeShow = (id?: number) => {
   if (id) {
     editing.value = true
-    getEvent(id, form, loading)
+    service.getEvent(id, form, loading)
   }
 }
 
@@ -45,7 +46,7 @@ const onHide = () => {
 
 const onSave = async () => {
   const isValid = await vuelidate.value.$validate()
-  if (isValid) saveEvent(form, loading)
+  if (isValid) service.saveEvent(form, loading)
 }
 </script>
 
