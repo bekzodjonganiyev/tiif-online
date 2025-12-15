@@ -34,7 +34,7 @@ const showSessionModal = () => modal.show("session", props.id)
         color="danger"
         icon-class="text-xl"
         icon-name="lucide:trash-2"
-        :label="$t('actions.deactivate')"
+        :label="$t('actions.delete')"
         @click="deleteSession(id)"
       />
     </ui-button-group>

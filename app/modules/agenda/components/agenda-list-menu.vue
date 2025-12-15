@@ -34,7 +34,7 @@ const showAgendaModal = () => modal.show("agenda", props.id)
         color="danger"
         icon-class="text-xl"
         icon-name="lucide:trash-2"
-        :label="$t('actions.deactivate')"
+        :label="$t('actions.delete')"
         @click="deleteAgenda(id)"
       />
     </ui-button-group>

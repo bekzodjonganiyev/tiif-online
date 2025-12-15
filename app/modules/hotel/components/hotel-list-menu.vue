@@ -36,7 +36,7 @@ const showHotelModal = () => {
         color="danger"
         icon-class="text-xl"
         icon-name="lucide:trash-2"
-        :label="$t('actions.deactivate')"
+        :label="$t('actions.delete')"
         @click="deleteHotel(id)"
       />
     </ui-button-group>
