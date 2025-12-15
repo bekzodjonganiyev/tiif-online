@@ -22,7 +22,7 @@ const cols = computed<ITableCol<IAgenda>[]>(() => [
     label: t("labels.agenda_title")
   },
   {
-    name: "date",
+    name: "day",
     label: t("labels.agenda_date")
   },
   {

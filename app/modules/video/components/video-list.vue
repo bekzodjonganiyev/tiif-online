@@ -18,8 +18,8 @@ const cols = computed<ITableCol<IVideo>[]>(() => [
     dataClass: "text-center"
   },
   {
-    name: "title",
-    label: t("labels.video_title")
+    name: "video_url",
+    label: t("labels.video_url")
   },
   {
     name: "status",
@@ -71,8 +71,13 @@ onMounted(() => service.getVideoList())
         :loading="loading"
         :empty-text="$t('messages.info.data_not_found')"
       >
+        <template #video_url="{ row }">
+          <a class="underline hover:text-blue-600" target="_blank" rel="noopener noreferrer" :href="row.video_url">
+            {{ row.video_url }}
+          </a>
+        </template>
         <template #actions="{ row }">
-          <video-list-menu :id="row.id" :name="row.title" />
+          <video-list-menu :id="row.id" :name="row.video_url" />
         </template>
       </ui-table>
     </div>

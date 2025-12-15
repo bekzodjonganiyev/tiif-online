@@ -6,13 +6,13 @@ declare global {
 
 export interface IVideo {
   id: number
-  title: string
+  video_url: string
   status: boolean
 }
 
 export class VideoDTO {
   id!: number
-  title: string = ""
+  video_url: string = ""
   status: boolean = true
 
   constructor(data?: Partial<IVideo>) {
@@ -23,5 +23,5 @@ export class VideoDTO {
 }
 
 export class VideoParamsDTO {
-  title: string = ""
+  video_url: string = ""
 }

@@ -1,11 +1,11 @@
-import { type IHotel, type IHotelImage, type IHotelList, HotelDTO } from "@/modules/hotel"
+import { type IHotel, type IHotelImage, HotelDTO } from "@/modules/hotel"
 
 export const useHotelApi = () => {
   const { $http } = useNuxtApp()
-  const BASE_URL = "/admin/participant-categories"
+  const BASE_URL = "/admin/hotels"
   const DOC_BASE_URL = "/files"
 
-  const getHotelList = (params?: any): AsyncResponseContainer<IHotelList[]> => {
+  const getHotelList = (params?: any): AsyncResponseContainer<IHotel[]> => {
     return $http.$get(BASE_URL, { params })
   }
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useHotelStore, useHotelService } from "@/modules/hotel"
-import type { IHotelList } from "@/modules/hotel"
+import type { IHotel } from "@/modules/hotel"
 import { HotelListMenu } from "@/modules/hotel"
 
 const { t } = useI18n()
@@ -10,7 +10,7 @@ const store = useHotelStore()
 const service = useHotelService()
 const { loading, items, params } = storeToRefs(store)
 
-const cols = computed<ITableCol<IHotelList>[]>(() => [
+const cols = computed<ITableCol<IHotel>[]>(() => [
   {
     name: "id",
     label: t("labels.sequence"),
@@ -18,13 +18,28 @@ const cols = computed<ITableCol<IHotelList>[]>(() => [
     dataClass: "text-center"
   },
   {
-    name: "icon",
-    label: t("labels.hotel_icon"),
-    width: "40px"
+    name: "image",
+    label: t("labels.image")
   },
   {
     name: "name",
-    label: t("labels.hotel_title")
+    label: t("labels.hotel_name")
+  },
+  {
+    name: "url",
+    label: t("labels.website")
+  },
+  {
+    name: "city",
+    label: t("labels.city")
+  },
+  {
+    name: "promo_code",
+    label: t("labels.promo_code")
+  },
+  {
+    name: "sort",
+    label: t("labels.sort_order")
   },
   {
     name: "status",
@@ -76,7 +91,7 @@ onMounted(() => service.getHotelList())
         :empty-text="$t('messages.info.data_not_found')"
       >
         <template #icon="{ row }">
-          <ui-avatar size="size-10" font-size="text-base" :src="row.icon?.url" :label="row.name" />
+          <ui-avatar size="size-10" font-size="text-base" :src="row.image?.url" :label="row.name" />
         </template>
         <template #actions="{ row }">
           <hotel-list-menu :id="row.id" :name="row.name" />

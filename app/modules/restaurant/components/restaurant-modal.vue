@@ -1,27 +1,25 @@
 <script setup lang="ts">
-import CategoryImage from "./restaurant-image.vue"
-import { CategoryDTO } from "@/modules/category"
-import { useCategoryService, useCategoryStore } from "@/modules/category"
+import { RestaurantDTO } from "../restaurant.model"
+import { useRestaurantService } from "../restaurant.service"
+import RestaurantImage from "./restaurant-image.vue"
 
 const { t } = useI18n()
-const { required } = useRule()
+const { required, numeric, minValue, requiredIf } = useRule() // Assuming 'url' rule is available for validation
 
-const service = useCategoryService()
-const store = useCategoryStore()
-const { image } = storeToRefs(store)
+const { saveRestaurant, getRestaurant } = useRestaurantService()
 
 const editing = ref(false)
 const loading = ref(false)
-const form = ref<CategoryDTO>(new CategoryDTO())
+const form = ref<RestaurantDTO>(new RestaurantDTO())
 
 const rules = computed(() => ({
   name: { required },
-  payment_required: { required }, // Boolean fields should generally be present/required
-  cv_required: { required },
-  accreditation_required: { required },
-  session_required: { required },
-  show_in_register: { required },
-  status: { required }
+  url: { required },
+  city: { required },
+  desc: { required },
+  instagram: { required },
+  sort: { required, numeric, minValue: minValue(1) },
+  status: { required: requiredIf(() => editing.value) }
 }))
 
 const label = computed(() => (editing.value ? t("actions.edit") : t("actions.add")))
@@ -31,27 +29,26 @@ const { hasError, vuelidate } = useValidate(form, rules)
 const onBeforeShow = (id?: number) => {
   if (id) {
     editing.value = true
-    service.getCategory(id, form, loading)
+    getRestaurant(id, form, loading)
   }
 }
 
 const onHide = () => {
   editing.value = false
   loading.value = false
-  image.value = { id: 0, url: "", isLocal: false, file: null }
-  form.value = new CategoryDTO()
+  form.value = new RestaurantDTO()
   vuelidate.value.$reset()
 }
 
 const onSave = async () => {
   const isValid = await vuelidate.value.$validate()
-  if (isValid) service.saveCategory(form, loading)
+  if (isValid) saveRestaurant(form, loading)
 }
 </script>
 
 <template>
   <ui-modal
-    id="category"
+    id="restaurant"
     size="md"
     :loading="loading"
     :label="label"
@@ -60,46 +57,34 @@ const onSave = async () => {
     @hide="onHide"
   >
     <div class="grid gap-4 p-4 md:grid-cols-2">
-      <category-image :label="$t('labels.category_image')" />
+      <restaurant-image class="md:col-span-2" :label="$t('labels.featured_image')" />
 
-      <ui-form-group v-bind="hasError('name')" class="md:col-span-2" required :label="$t('labels.type_title')">
-        <ui-input v-model="form.name" :placeholder="$t('labels.type_title')" />
+      <ui-form-group v-bind="hasError('name')" required :label="$t('labels.restaurant_name')">
+        <ui-input v-model="form.name" :placeholder="$t('labels.restaurant_name')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('payment_required')" :label="$t('labels.payment_required')">
-        <ui-switch
-          v-model="form.payment_required"
-          :label="form.payment_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('city')" required :label="$t('labels.city')">
+        <ui-input v-model="form.city" :placeholder="$t('labels.city')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('cv_required')" :label="$t('labels.cv_required')">
-        <ui-switch v-model="form.cv_required" :label="form.cv_required ? $t('labels.yes') : $t('labels.no')" />
+      <ui-form-group v-bind="hasError('url')" required :label="$t('labels.website_url')">
+        <ui-input v-model="form.url" type="url" :placeholder="$t('labels.website_url')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('accreditation_required')" :label="$t('labels.accreditation_required')">
-        <ui-switch
-          v-model="form.accreditation_required"
-          :label="form.accreditation_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('instagram')" required :label="$t('labels.instagram_url')">
+        <ui-input v-model="form.instagram" type="url" :placeholder="$t('labels.instagram_url')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('session_required')" :label="$t('labels.session_required')">
-        <ui-switch
-          v-model="form.session_required"
-          :label="form.session_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('sort')" required :label="$t('labels.sort_order')">
+        <ui-input v-model.number="form.sort" type="number" :placeholder="$t('labels.sort_order')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('show_in_register')" :label="$t('labels.show_in_register')">
-        <ui-switch
-          v-model="form.show_in_register"
-          :label="form.show_in_register ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('desc')" required :label="$t('labels.description')">
+        <ui-textarea v-model="form.desc" rows="4" :placeholder="$t('labels.description')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('status')" :label="$t('labels.status')">
-        <ui-switch v-model="form.status" :label="form.status ? $t('labels.active') : $t('labels.inactive')" />
+      <ui-form-group v-if="editing" v-bind="hasError('status')" required :label="$t('labels.status')">
+        <ui-switch v-model="form.status" :true-label="$t('labels.active')" :false-label="$t('labels.inactive')" />
       </ui-form-group>
     </div>
 

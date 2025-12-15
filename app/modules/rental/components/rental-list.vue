@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useRentalStore, useRentalService } from "@/modules/rental"
-import type { IRentalList } from "@/modules/rental"
+import type { IRental } from "@/modules/rental"
 import { RentalListMenu } from "@/modules/rental"
 
 const { t } = useI18n()
@@ -10,7 +10,7 @@ const store = useRentalStore()
 const service = useRentalService()
 const { loading, items, params } = storeToRefs(store)
 
-const cols = computed<ITableCol<IRentalList>[]>(() => [
+const cols = computed<ITableCol<IRental>[]>(() => [
   {
     name: "id",
     label: t("labels.sequence"),
@@ -18,13 +18,20 @@ const cols = computed<ITableCol<IRentalList>[]>(() => [
     dataClass: "text-center"
   },
   {
-    name: "icon",
-    label: t("labels.rental_icon"),
-    width: "40px"
+    name: "image",
+    label: t("labels.logo")
   },
   {
     name: "name",
-    label: t("labels.rental_title")
+    label: t("labels.company_name")
+  },
+  {
+    name: "with_driver",
+    label: t("labels.with_driver")
+  },
+  {
+    name: "sort",
+    label: t("labels.sort_order")
   },
   {
     name: "status",
@@ -76,7 +83,7 @@ onMounted(() => service.getRentalList())
         :empty-text="$t('messages.info.data_not_found')"
       >
         <template #icon="{ row }">
-          <ui-avatar size="size-10" font-size="text-base" :src="row.icon?.url" :label="row.name" />
+          <ui-avatar size="size-10" font-size="text-base" :src="row.image?.url" :label="row.name" />
         </template>
         <template #actions="{ row }">
           <rental-list-menu :id="row.id" :name="row.name" />

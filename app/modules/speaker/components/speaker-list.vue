@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useSpeakerStore, useSpeakerService } from "@/modules/speaker"
-import type { ISpeakerList } from "@/modules/speaker"
+import type { ISpeaker } from "@/modules/speaker"
 import { SpeakerListMenu } from "@/modules/speaker"
 
 const { t } = useI18n()
@@ -10,7 +10,7 @@ const store = useSpeakerStore()
 const service = useSpeakerService()
 const { loading, items, params } = storeToRefs(store)
 
-const cols = computed<ITableCol<ISpeakerList>[]>(() => [
+const cols = computed<ITableCol<ISpeaker>[]>(() => [
   {
     name: "id",
     label: t("labels.sequence"),
@@ -18,13 +18,21 @@ const cols = computed<ITableCol<ISpeakerList>[]>(() => [
     dataClass: "text-center"
   },
   {
-    name: "icon",
-    label: t("labels.speaker_icon"),
-    width: "40px"
+    name: "photo",
+    label: t("labels.photo")
   },
   {
-    name: "name",
-    label: t("labels.speaker_title")
+    name: "full_name",
+    label: t("labels.full_name")
+  },
+  {
+    name: "position",
+    label: t("labels.position")
+  },
+  {
+    name: "sort",
+    label: t("labels.sort_order"),
+    width: "80px"
   },
   {
     name: "status",
@@ -75,11 +83,11 @@ onMounted(() => service.getSpeakerList())
         :loading="loading"
         :empty-text="$t('messages.info.data_not_found')"
       >
-        <template #icon="{ row }">
-          <ui-avatar size="size-10" font-size="text-base" :src="row.icon?.url" :label="row.name" />
+        <template #photo="{ row }">
+          <ui-avatar size="size-10" font-size="text-base" :src="row.photo?.url" :label="row.full_name" />
         </template>
         <template #actions="{ row }">
-          <speaker-list-menu :id="row.id" :name="row.name" />
+          <speaker-list-menu :id="row.id" :name="row.full_name" />
         </template>
       </ui-table>
     </div>

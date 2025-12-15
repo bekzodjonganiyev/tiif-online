@@ -42,7 +42,7 @@ export const useHotelService = () => {
       .getHotel(id)
       .then((res) => {
         form.value = new HotelDTO(res.data)
-        image.value = { url: res.data.icon?.url, id: res.data.icon?.id, isLocal: false, file: undefined }
+        image.value = { url: res.data.image?.url, id: res.data.image?.id, isLocal: false, file: undefined }
       })
       .finally(() => (loading.value = false))
   }
@@ -55,7 +55,7 @@ export const useHotelService = () => {
 
     // Upload image and set fileId
     if (image.value.file) {
-      form.value.icon = await uploadHotelImage()
+      form.value.image = await uploadHotelImage()
     }
 
     action(form.value)

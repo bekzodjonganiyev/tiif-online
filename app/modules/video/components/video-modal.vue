@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { VideoDTO } from "../video.model"
-import { useVideoService } from "../video.service"
+import { VideoDTO } from "@/modules/video"
+import { useVideoService } from "@/modules/video"
 
 const { t } = useI18n()
 const { required, requiredIf } = useRule()
@@ -12,7 +12,7 @@ const loading = ref(false)
 const form = ref<VideoDTO>(new VideoDTO())
 
 const rules = computed(() => ({
-  title: { required },
+  video_url: { required },
   status: { required: requiredIf(() => editing.value) }
 }))
 
@@ -51,8 +51,8 @@ const onSave = async () => {
     @hide="onHide"
   >
     <div class="grid gap-4 p-4">
-      <ui-form-group v-bind="hasError('title')" required :label="$t('labels.video_title')">
-        <ui-input v-model="form.title" :placeholder="$t('labels.video_title')" />
+      <ui-form-group v-bind="hasError('video_url')" required :label="$t('labels.video_url')">
+        <ui-input v-model="form.video_url" :placeholder="$t('labels.video_url')" />
       </ui-form-group>
       <ui-form-group v-if="editing" v-bind="hasError('status')" required :label="$t('labels.status')">
         <ui-radio v-model="form.status" :value="true" :label="$t('labels.active')" />

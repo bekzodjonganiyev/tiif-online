@@ -52,7 +52,7 @@ const menu = computed<SidebarMenuList>(() => [
   },
   {
     title: t("labels.agenda"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:newspaper" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar-days" } },
     href: localePath("/admin/agenda")
   },
   {
@@ -62,22 +62,22 @@ const menu = computed<SidebarMenuList>(() => [
   },
   {
     title: t("labels.hotel"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:hotel" } },
     href: localePath("/admin/hotel")
   },
   {
     title: t("labels.restaurant"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:utensils" } },
     href: localePath("/admin/restaurant")
   },
   {
     title: t("labels.rental"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:car-front" } },
     href: localePath("/admin/rental")
   },
   {
     title: t("labels.speaker"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:file-user" } },
     href: localePath("/admin/speaker")
   },
   {

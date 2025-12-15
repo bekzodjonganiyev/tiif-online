@@ -4,7 +4,7 @@ import { CategoryDTO } from "@/modules/category"
 import { useCategoryService, useCategoryStore } from "@/modules/category"
 
 const { t } = useI18n()
-const { required } = useRule()
+const { required, requiredIf } = useRule()
 
 const service = useCategoryService()
 const store = useCategoryStore()
@@ -21,7 +21,7 @@ const rules = computed(() => ({
   accreditation_required: { required },
   session_required: { required },
   show_in_register: { required },
-  status: { required }
+  status: { required: requiredIf(() => editing.value) }
 }))
 
 const label = computed(() => (editing.value ? t("actions.edit") : t("actions.add")))
@@ -98,7 +98,7 @@ const onSave = async () => {
         />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('status')" :label="$t('labels.status')">
+      <ui-form-group v-if="editing" v-bind="hasError('status')" :label="$t('labels.status')">
         <ui-switch v-model="form.status" :label="form.status ? $t('labels.active') : $t('labels.inactive')" />
       </ui-form-group>
     </div>

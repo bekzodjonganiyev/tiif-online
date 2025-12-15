@@ -7,37 +7,29 @@ declare global {
 export interface IHotel {
   id: number
   name: string
-  icon: { url: string; id: number }
-  payment_required: boolean
-  cv_required: boolean
-  accreditation_required: boolean
-  session_required: boolean
-  show_in_register: boolean
+  url: string
+  city: number
+  promo_code: string
+  image: { url: string; id: number }
+  sort: number
   status: boolean
-}
-
-export interface IHotelList {
-  id: number
-  name: string
-  status: boolean
-  icon: { url: string; id: number }
 }
 
 export class HotelDTO {
   id!: number
   name: string = ""
-  icon: any
-  payment_required: boolean = false
-  cv_required: boolean = false
-  accreditation_required: boolean = false
-  session_required: boolean = false
-  show_in_register: boolean = false
+  desc: string = ""
+  url: string = ""
+  city: string = ""
+  promo_code: string = ""
+  image: any
+  sort: number = 0
   status: boolean = false
 
   constructor(data?: Partial<IHotel>) {
     if (data) {
       Object.assign(this, data)
-      this.icon = data.icon
+      this.image = data.image
     }
   }
 }

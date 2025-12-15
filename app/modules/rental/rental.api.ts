@@ -1,11 +1,11 @@
-import { type IRental, type IRentalImage, type IRentalList, RentalDTO } from "@/modules/rental"
+import { type IRentalImage, type IRental, RentalDTO } from "@/modules/rental"
 
 export const useRentalApi = () => {
   const { $http } = useNuxtApp()
-  const BASE_URL = "/admin/participant-categories"
+  const BASE_URL = "/admin/rentals"
   const DOC_BASE_URL = "/files"
 
-  const getRentalList = (params?: any): AsyncResponseContainer<IRentalList[]> => {
+  const getRentalList = (params?: any): AsyncResponseContainer<IRental[]> => {
     return $http.$get(BASE_URL, { params })
   }
 

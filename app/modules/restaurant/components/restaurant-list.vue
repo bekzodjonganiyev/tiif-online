@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useRestaurantStore, useRestaurantService } from "@/modules/restaurant"
-import type { IRestaurantList } from "@/modules/restaurant"
+import type { IRestaurant } from "@/modules/restaurant"
 import { RestaurantListMenu } from "@/modules/restaurant"
 
 const { t } = useI18n()
@@ -10,7 +10,7 @@ const store = useRestaurantStore()
 const service = useRestaurantService()
 const { loading, items, params } = storeToRefs(store)
 
-const cols = computed<ITableCol<IRestaurantList>[]>(() => [
+const cols = computed<ITableCol<IRestaurant>[]>(() => [
   {
     name: "id",
     label: t("labels.sequence"),
@@ -19,12 +19,11 @@ const cols = computed<ITableCol<IRestaurantList>[]>(() => [
   },
   {
     name: "icon",
-    label: t("labels.restaurant_icon"),
-    width: "40px"
+    label: t("labels.featured_image")
   },
   {
     name: "name",
-    label: t("labels.restaurant_title")
+    label: t("labels.restaurant_name")
   },
   {
     name: "status",
@@ -76,7 +75,7 @@ onMounted(() => service.getRestaurantList())
         :empty-text="$t('messages.info.data_not_found')"
       >
         <template #icon="{ row }">
-          <ui-avatar size="size-10" font-size="text-base" :src="row.icon?.url" :label="row.name" />
+          <ui-avatar size="size-10" font-size="text-base" :src="row.image?.url" :label="row.name" />
         </template>
         <template #actions="{ row }">
           <restaurant-list-menu :id="row.id" :name="row.name" />

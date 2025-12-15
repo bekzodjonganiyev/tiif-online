@@ -1,12 +1,12 @@
 <script setup lang="ts">
+import { HotelDTO } from "../hotel.model"
 import HotelImage from "./hotel-image.vue"
-import { HotelDTO } from "@/modules/hotel"
 import { useHotelService, useHotelStore } from "@/modules/hotel"
 
 const { t } = useI18n()
-const { required } = useRule()
+const { required, numeric, minValue, requiredIf } = useRule()
 
-const service = useHotelService()
+const { saveHotel, getHotel } = useHotelService()
 const store = useHotelStore()
 const { image } = storeToRefs(store)
 
@@ -16,12 +16,11 @@ const form = ref<HotelDTO>(new HotelDTO())
 
 const rules = computed(() => ({
   name: { required },
-  payment_required: { required }, // Boolean fields should generally be present/required
-  cv_required: { required },
-  accreditation_required: { required },
-  session_required: { required },
-  show_in_register: { required },
-  status: { required }
+  url: { required }, // URL validation
+  city: { required },
+  promo_code: { required },
+  sort: { required, numeric, minValue: minValue(1) },
+  status: { required: requiredIf(() => editing.value) }
 }))
 
 const label = computed(() => (editing.value ? t("actions.edit") : t("actions.add")))
@@ -31,21 +30,21 @@ const { hasError, vuelidate } = useValidate(form, rules)
 const onBeforeShow = (id?: number) => {
   if (id) {
     editing.value = true
-    service.getHotel(id, form, loading)
+    getHotel(id, form, loading)
   }
 }
 
 const onHide = () => {
   editing.value = false
   loading.value = false
-  image.value = { id: 0, url: "", isLocal: false, file: null }
   form.value = new HotelDTO()
+  image.value = { id: 0, url: "", file: null, isLocal: false }
   vuelidate.value.$reset()
 }
 
 const onSave = async () => {
   const isValid = await vuelidate.value.$validate()
-  if (isValid) service.saveHotel(form, loading)
+  if (isValid) saveHotel(form, loading)
 }
 </script>
 
@@ -59,47 +58,31 @@ const onSave = async () => {
     @before-show="onBeforeShow"
     @hide="onHide"
   >
-    <div class="grid gap-4 p-4 md:grid-cols-2">
-      <hotel-image :label="$t('labels.hotel_image')" />
+    <div class="grid gap-4 p-4">
+      <hotel-image :label="$t('labels.featured_image')" />
 
-      <ui-form-group v-bind="hasError('name')" class="md:col-span-2" required :label="$t('labels.type_title')">
-        <ui-input v-model="form.name" :placeholder="$t('labels.type_title')" />
+      <ui-form-group v-bind="hasError('name')" required :label="$t('labels.hotel_name')">
+        <ui-input v-model="form.name" :placeholder="$t('labels.hotel_name')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('payment_required')" :label="$t('labels.payment_required')">
-        <ui-switch
-          v-model="form.payment_required"
-          :label="form.payment_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('city')" required :label="$t('labels.city')">
+        <ui-input v-model="form.city" :placeholder="$t('labels.city')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('cv_required')" :label="$t('labels.cv_required')">
-        <ui-switch v-model="form.cv_required" :label="form.cv_required ? $t('labels.yes') : $t('labels.no')" />
+      <ui-form-group v-bind="hasError('url')" required :label="$t('labels.website_url')">
+        <ui-input v-model="form.url" type="url" :placeholder="$t('labels.website_url')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('accreditation_required')" :label="$t('labels.accreditation_required')">
-        <ui-switch
-          v-model="form.accreditation_required"
-          :label="form.accreditation_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('promo_code')" required :label="$t('labels.promo_code')">
+        <ui-input v-model="form.promo_code" :placeholder="$t('labels.promo_code')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('session_required')" :label="$t('labels.session_required')">
-        <ui-switch
-          v-model="form.session_required"
-          :label="form.session_required ? $t('labels.yes') : $t('labels.no')"
-        />
+      <ui-form-group v-bind="hasError('sort')" required :label="$t('labels.sort_order')">
+        <ui-input v-model.number="form.sort" type="number" :placeholder="$t('labels.sort_order')" />
       </ui-form-group>
 
-      <ui-form-group v-bind="hasError('show_in_register')" :label="$t('labels.show_in_register')">
-        <ui-switch
-          v-model="form.show_in_register"
-          :label="form.show_in_register ? $t('labels.yes') : $t('labels.no')"
-        />
-      </ui-form-group>
-
-      <ui-form-group v-bind="hasError('status')" :label="$t('labels.status')">
-        <ui-switch v-model="form.status" :label="form.status ? $t('labels.active') : $t('labels.inactive')" />
+      <ui-form-group v-if="editing" v-bind="hasError('status')" required :label="$t('labels.status')">
+        <ui-switch v-model="form.status" :true-label="$t('labels.active')" :false-label="$t('labels.inactive')" />
       </ui-form-group>
     </div>
 

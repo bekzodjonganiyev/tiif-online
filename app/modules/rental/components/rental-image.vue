@@ -23,7 +23,7 @@ onChange(async (files) => {
   <div class="mb-4 flex items-start gap-4">
     <ui-avatar size="size-24" font-size="text-4xl" :src="image.url" :label="label" />
 
-    <ui-form-group :label="$t('labels.rental_icon')">
+    <ui-form-group :label="$t('labels.featured_image')">
       <div class="mt-2 flex items-center gap-2">
         <ui-button variant="white" color="secondary" size="sm" :label="$t('actions.upload')" @click="() => open()" />
 

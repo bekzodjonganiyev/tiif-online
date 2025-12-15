@@ -1,11 +1,11 @@
-import { type IRestaurant, type IRestaurantImage, type IRestaurantList, RestaurantDTO } from "@/modules/restaurant"
+import { type IRestaurantImage, type IRestaurant, RestaurantDTO } from "@/modules/restaurant"
 
 export const useRestaurantApi = () => {
   const { $http } = useNuxtApp()
-  const BASE_URL = "/admin/participant-categories"
+  const BASE_URL = "/admin/restaurants"
   const DOC_BASE_URL = "/files"
 
-  const getRestaurantList = (params?: any): AsyncResponseContainer<IRestaurantList[]> => {
+  const getRestaurantList = (params?: any): AsyncResponseContainer<IRestaurant[]> => {
     return $http.$get(BASE_URL, { params })
   }
 

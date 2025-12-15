@@ -1,11 +1,11 @@
-import { type ISpeaker, type ISpeakerImage, type ISpeakerList, SpeakerDTO } from "@/modules/speaker"
+import { type ISpeaker, type ISpeakerImage, SpeakerDTO } from "@/modules/speaker"
 
 export const useSpeakerApi = () => {
   const { $http } = useNuxtApp()
-  const BASE_URL = "/admin/participant-categories"
+  const BASE_URL = "/admin/speakers"
   const DOC_BASE_URL = "/files"
 
-  const getSpeakerList = (params?: any): AsyncResponseContainer<ISpeakerList[]> => {
+  const getSpeakerList = (params?: any): AsyncResponseContainer<ISpeaker[]> => {
     return $http.$get(BASE_URL, { params })
   }
 

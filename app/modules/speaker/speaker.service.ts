@@ -42,7 +42,7 @@ export const useSpeakerService = () => {
       .getSpeaker(id)
       .then((res) => {
         form.value = new SpeakerDTO(res.data)
-        image.value = { url: res.data.icon?.url, id: res.data.icon?.id, isLocal: false, file: undefined }
+        image.value = { url: res.data.photo?.url, id: res.data.photo?.id, isLocal: false, file: undefined }
       })
       .finally(() => (loading.value = false))
   }
@@ -53,10 +53,11 @@ export const useSpeakerService = () => {
     // Save or update based on ID
     const action = form.value.id ? api.updateSpeaker : api.saveSpeaker
 
-    // Upload image and set fileId
-    if (image.value.file) {
-      form.value.icon = await uploadSpeakerImage()
-    }
+    // Upload image and set fileId on save
+    if (image.value.file) form.value.photo = await uploadSpeakerImage()
+
+    // Set existing image ID on update
+    if (image.value.id) form.value.photo = image.value.id
 
     action(form.value)
       .then(() => {
