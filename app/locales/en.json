@@ -49,7 +49,13 @@
     "views": "Views",
     "date_published": "Date Published",
     "post": "Posts",
-    "post_image": "Post Image"
+    "post_image": "Post Image",
+    "results": "Results",
+    "agenda_title": "Agenda title",
+    "day": "Day",
+    "document": "Related document",
+    "sort_order": "Sort order",
+    "agenda": "Agendas"
   },
   "actions": {
     "get_in_touch": "Get consultation",
