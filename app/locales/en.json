@@ -55,7 +55,14 @@
     "day": "Day",
     "document": "Related document",
     "sort_order": "Sort order",
-    "agenda": "Agendas"
+    "agenda": "Agendas",
+    "faq": "FAQs",
+    "hotel": "Hotels",
+    "restaurant": "Restaurants",
+    "rental": "Rentals",
+    "speaker": "Speakers",
+    "video": "Videos",
+    "dashboard": "Dashboard"
   },
   "actions": {
     "get_in_touch": "Get consultation",
