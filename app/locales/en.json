@@ -80,6 +80,21 @@
     "service_name": "Service Name",
     "with_driver": "Available with Driver"
   },
+  "descriptions": {
+    "session": "Manage event sessions here",
+    "event": "Manage events here",
+    "forum": "Manage forums here",
+    "direction": "Manage directions here",
+    "category": "Manage blog categories here",
+    "post": "Manage blog posts here",
+    "agenda": "Manage event agendas here",
+    "faq": "Manage frequently asked questions here",
+    "hotel": "Manage recommended hotels here",
+    "restaurant": "Manage recommended restaurants here",
+    "rental": "Manage car rental services here",
+    "speaker": "Manage event speakers here",
+    "video": "Manage event videos here"
+  },
   "actions": {
     "get_in_touch": "Get consultation",
     "contact": "Contact",
@@ -96,7 +111,8 @@
     "sign_in": "Sign In",
     "upload": "Upload",
     "change": "Change",
-    "remove": "Remove"
+    "remove": "Remove",
+    "toggle_sidebar": "Toggle Sidebar"
   },
   "placeholders": {
     "search": "Type to search...",

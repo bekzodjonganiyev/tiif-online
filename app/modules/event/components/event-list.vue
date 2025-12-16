@@ -22,28 +22,24 @@ const cols = computed<ITableCol<IEventList>[]>(() => [
     label: t("labels.event_title")
   },
   {
-    name: "event_dates",
-    label: t("labels.event_date_range"),
-    dataClass: "text-center",
-    width: "220px"
+    name: "year",
+    label: t("labels.year")
+  },
+  {
+    name: "start_date",
+    label: t("labels.start_date")
+  },
+  {
+    name: "end_date",
+    label: t("labels.end_date")
   },
   {
     name: "early_price",
-    label: t("labels.early_price"),
-    dataClass: "text-right",
-    width: "100px"
-  },
-  {
-    name: "registration_window",
-    label: t("labels.registration_window"),
-    dataClass: "text-center",
-    width: "220px"
+    label: t("labels.price")
   },
   {
     name: "status",
-    label: t("labels.status"),
-    dataClass: "text-center",
-    width: "80px"
+    label: t("labels.status")
   },
   {
     name: "actions",
@@ -90,6 +86,12 @@ onMounted(() => service.getEvents())
         :loading="loading"
         :empty-text="$t('messages.info.data_not_found')"
       >
+        <template #status="{ row }">
+          <ui-badge
+            :label="row.status ? $t('labels.active') : $t('labels.inactive')"
+            :color="row.status ? 'success' : 'danger'"
+          />
+        </template>
         <template #actions="{ row }">
           <event-list-menu :id="row.id" :name="row.title" />
         </template>

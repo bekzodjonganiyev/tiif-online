@@ -76,6 +76,12 @@ onMounted(() => service.getVideoList())
             {{ row.video_url }}
           </a>
         </template>
+        <template #status="{ row }">
+          <ui-badge
+            :label="row.status ? $t('labels.active') : $t('labels.inactive')"
+            :color="row.status ? 'success' : 'danger'"
+          />
+        </template>
         <template #actions="{ row }">
           <video-list-menu :id="row.id" :name="row.video_url" />
         </template>

@@ -71,6 +71,12 @@ onMounted(() => service.getAgendaList())
         :loading="loading"
         :empty-text="$t('messages.info.data_not_found')"
       >
+        <template #status="{ row }">
+          <ui-badge
+            :label="row.status ? $t('labels.active') : $t('labels.inactive')"
+            :color="row.status ? 'success' : 'danger'"
+          />
+        </template>
         <template #actions="{ row }">
           <agenda-list-menu :id="row.id" :name="row.title" />
         </template>

@@ -5,7 +5,7 @@ import { SessionDTO } from "../session.model"
 import { useSessionService } from "../session.service"
 
 const { t } = useI18n()
-const { required } = useRule()
+const { required, requiredIf } = useRule()
 
 const service = useSessionService()
 
@@ -15,7 +15,8 @@ const form = ref<SessionDTO>(new SessionDTO())
 
 const rules = computed(() => ({
   title: { required },
-  date: { required }
+  date: { required },
+  status: { required: requiredIf(() => editing.value) }
 }))
 
 const label = computed(() => (editing.value ? t("actions.edit") : t("actions.add")))
@@ -67,6 +68,10 @@ const onBeforeShow = (id?: number) => {
           :enable-time-picker="false"
           :dark="isDark"
         />
+      </ui-form-group>
+
+      <ui-form-group v-if="editing" v-bind="hasError('status')" required :label="$t('labels.status')">
+        <ui-switch v-model="form.status" :true-label="$t('labels.active')" :false-label="$t('labels.inactive')" />
       </ui-form-group>
     </div>
 

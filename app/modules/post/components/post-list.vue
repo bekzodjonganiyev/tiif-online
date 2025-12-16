@@ -86,6 +86,12 @@ onMounted(() => service.getPostList())
         <template #image="{ row }">
           <ui-avatar size="size-10" font-size="text-base" :src="row.image?.url" :label="row.title" />
         </template>
+        <template #status="{ row }">
+          <ui-badge
+            :label="row.status ? $t('labels.active') : $t('labels.inactive')"
+            :color="row.status ? 'success' : 'danger'"
+          />
+        </template>
         <template #actions="{ row }">
           <post-list-menu :id="row.id" :name="row.title" />
         </template>

@@ -2,12 +2,12 @@
 
 <template>
   <div class="flex min-h-screen flex-col overflow-hidden">
-    <header></header>
+    <header>Header</header>
 
     <main class="grow">
       <slot />
     </main>
 
-    <footer></footer>
+    <footer>Footer</footer>
   </div>
 </template>

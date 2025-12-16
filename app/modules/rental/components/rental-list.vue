@@ -85,6 +85,12 @@ onMounted(() => service.getRentalList())
         <template #icon="{ row }">
           <ui-avatar size="size-10" font-size="text-base" :src="row.image?.url" :label="row.name" />
         </template>
+        <template #status="{ row }">
+          <ui-badge
+            :label="row.status ? $t('labels.active') : $t('labels.inactive')"
+            :color="row.status ? 'success' : 'danger'"
+          />
+        </template>
         <template #actions="{ row }">
           <rental-list-menu :id="row.id" :name="row.name" />
         </template>
