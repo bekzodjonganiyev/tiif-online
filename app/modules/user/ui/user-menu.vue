@@ -3,11 +3,11 @@ import { breakpointsTailwind } from "@vueuse/core"
 import { UserAvatar } from "@/modules/user"
 
 const { sm } = useBreakpoints(breakpointsTailwind)
-const { $session } = useNuxtApp()
+const { $adminSession } = useNuxtApp()
 const { confirmSignOut } = useAlert()
-const { user } = $session
+const { user } = $adminSession
 
-const onSignOut = () => confirmSignOut().then(() => $session.clear())
+const onSignOut = () => confirmSignOut().then(() => $adminSession.clear())
 </script>
 
 <template>

@@ -48,7 +48,8 @@ export default defineNuxtConfig({
   routeRules: {
     "/gateway/**": { proxy: process.env.NUXT_API_URL },
     "/admin/**": { ssr: false },
-    "/auth/**": { ssr: false }
+    "/auth/**": { ssr: false },
+    "/profile/**": { ssr: false }
   },
 
   runtimeConfig: {

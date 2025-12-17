@@ -4,7 +4,7 @@ import { FaqList, FaqModal } from "@/modules/faq"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

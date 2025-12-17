@@ -4,7 +4,7 @@ import { SessionList, SessionModal } from "@/modules/session"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

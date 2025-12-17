@@ -4,7 +4,7 @@ import { HotelList, HotelModal } from "@/modules/hotel"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

@@ -3,7 +3,7 @@ import { useUserService } from "@/modules/user"
 import { UserDTO } from "@/modules/user"
 
 const { required } = useRule()
-const { $session } = useNuxtApp()
+const { $adminSession } = useNuxtApp()
 const { saveUser } = useUserService()
 
 const loading = ref(false)
@@ -18,7 +18,7 @@ const rules = ref({
 const { vuelidate, hasError } = useValidate(form, rules)
 
 const onCancel = () => {
-  form.value = new UserDTO($session.user.value)
+  form.value = new UserDTO($adminSession.user.value)
   vuelidate.value?.$reset()
 }
 

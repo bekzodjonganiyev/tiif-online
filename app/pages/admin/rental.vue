@@ -4,7 +4,7 @@ import { RentalList, RentalModal } from "@/modules/rental"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

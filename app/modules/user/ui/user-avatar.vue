@@ -1,6 +1,6 @@
 <script setup lang="ts">
-const { $session } = useNuxtApp()
-const { user } = $session
+const { $adminSession } = useNuxtApp()
+const { user } = $adminSession
 </script>
 
 <template>

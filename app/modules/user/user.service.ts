@@ -3,18 +3,18 @@ import { UserDTO, UserPasswordDTO } from "@/modules/user"
 
 export const useUserService = () => {
   const userApi = useUserApi()
-  const { $session, $toast, $i18n } = useNuxtApp()
+  const { $adminSession, $toast, $i18n } = useNuxtApp()
 
   const getUser = async () => {
     try {
       const { data } = await userApi.getUser()
-      $session.user.value = data
-      $session.loaded.value = true
+      $adminSession.user.value = data
+      $adminSession.loaded.value = true
     } catch (error: any) {
       const statusList = [401, 403, 502]
 
       if (statusList.includes(error?.status)) {
-        $session.clear()
+        $adminSession.clear()
       }
     }
   }

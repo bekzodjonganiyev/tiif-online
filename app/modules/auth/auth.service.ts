@@ -20,7 +20,7 @@ export const useAuthService = () => {
       .signIn(payload.value)
       .then(({ data }) => {
         if (!data.access_token) return
-        localStorage.setItem("token", data.access_token)
+        localStorage.setItem("admin_token", data.access_token)
         router.replace(localePath("/admin"))
       })
       .finally(() => (loading.value = false))

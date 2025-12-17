@@ -4,7 +4,7 @@ import { PostList, PostModal } from "@/modules/post"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

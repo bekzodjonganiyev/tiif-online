@@ -4,7 +4,7 @@ import { DirectionList, DirectionModal } from "@/modules/direction"
 definePageMeta({
   layout: "admin",
   private: true,
-  middleware: ["auth"]
+  middleware: ["admin-auth"]
 })
 
 const { t } = useI18n()

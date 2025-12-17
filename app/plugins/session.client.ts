@@ -18,7 +18,7 @@ export default defineNuxtPlugin(() => {
     loading.value = false
     user.value = undefined
     localStorage.removeItem("token")
-    router.replace(localePath("/auth/sign-in"))
+    router.replace(localePath("/auth/login"))
   }
 
   const session = {

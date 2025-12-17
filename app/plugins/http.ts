@@ -34,8 +34,13 @@ export default defineNuxtPlugin(() => {
       config.headers = config.headers || {}
       config.headers["Accept-Language"] = $i18n.locale.value
 
+      const isAdminPath = location.pathname.startsWith("/admin") || location.pathname.startsWith("/auth/admin")
+      const tokenKey = isAdminPath ? "admin_token" : "token"
+
+      console.log(tokenKey)
+
       const headerToken = config.headers["Authorization"]
-      const token = localStorage.getItem("token")
+      const token = localStorage.getItem(tokenKey)
       if (!headerToken && token) config.headers["Authorization"] = `Bearer ${token}`
 
       return config
