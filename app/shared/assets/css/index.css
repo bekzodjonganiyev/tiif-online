@@ -9,6 +9,9 @@
 
 @plugin "@tailwindcss/typography";
 
+:root{
+  --primary-gradient: linear-gradient(180deg, rgba(0, 56, 116, 0) 0%, #003874 13.19%);
+}
 
 html {
   scrollbar-gutter: stable !important;

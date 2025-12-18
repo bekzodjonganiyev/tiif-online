@@ -1,80 +1,162 @@
-/* SF Pro Display - 900 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYBLACKITALIC.woff2") format("woff2");
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('NexaBold.woff2') format('woff2'),
+        url('NexaBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
 }
 
-/* SF Pro Display - 700 Normal */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYBOLD.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('NexaLight.woff2') format('woff2'),
+        url('NexaLight.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
 }
 
-/* SF Pro Display - 800 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYHEAVYITALIC.woff2") format("woff2");
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-Black.woff2') format('woff2'),
+        url('Nexa-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
 }
 
-/* SF Pro Display - 300 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYLIGHTITALIC.woff2") format("woff2");
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-BlackItalic.woff2') format('woff2'),
+        url('Nexa-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
 }
 
-/* SF Pro Display - 500 Normal */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYMEDIUM.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-Bold.woff2') format('woff2'),
+        url('Nexa-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
 }
 
-/* SF Pro Display - 400 Normal */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYREGULAR.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-BoldItalic.woff2') format('woff2'),
+        url('Nexa-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
 }
 
-/* SF Pro Display - 600 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYSEMIBOLDITALIC.woff2") format("woff2");
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-HeavyItalic.woff2') format('woff2'),
+        url('Nexa-HeavyItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
 }
 
-/* SF Pro Display - 200 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYTHINITALIC.woff2") format("woff2");
-  font-weight: 200;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-BookItalic.woff2') format('woff2'),
+        url('Nexa-BookItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
 }
 
-/* SF Pro Display - 100 Italic */
 @font-face {
-  font-family: "SF Pro Display";
-  src: url("/fonts/SFPRODISPLAYULTRALIGHTITALIC.woff2") format("woff2");
-  font-weight: 100;
-  font-style: italic;
-  font-display: swap;
+    font-family: 'Nexa';
+    src: url('Nexa-Heavy.woff2') format('woff2'),
+        url('Nexa-Heavy.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
 }
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-Book.woff2') format('woff2'),
+        url('Nexa-Book.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-RegularItalic.woff2') format('woff2'),
+        url('Nexa-RegularItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-LightItalic.woff2') format('woff2'),
+        url('Nexa-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-ThinItalic.woff2') format('woff2'),
+        url('Nexa-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-Thin.woff2') format('woff2'),
+        url('Nexa-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-Regular.woff2') format('woff2'),
+        url('Nexa-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-Light.woff2') format('woff2'),
+        url('Nexa-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-XBoldItalic.woff2') format('woff2'),
+        url('Nexa-XBoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nexa';
+    src: url('Nexa-XBold.woff2') format('woff2'),
+        url('Nexa-XBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

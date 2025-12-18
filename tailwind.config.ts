@@ -32,10 +32,13 @@ export default <Partial<Config>>{
     extend: {
       colors,
       fontFamily: {
-        sans: ["SF Pro Display", "sans-serif"]
+        sans: ["Nexa", "sans-serif"]
       },
       screens: {
         "3xl": "1920px"
+      },
+      backgroundImage: {
+        "primary-gradient": "var(--primary-gradient)"
       }
     },
     container: {

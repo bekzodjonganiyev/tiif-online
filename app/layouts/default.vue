@@ -1,13 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { LandingHeader } from "@/widgets/layout"
+import { LandingFooter } from "@/modules/layout"
+</script>
 
 <template>
-  <div class="flex min-h-screen flex-col overflow-hidden">
-    <header>Header</header>
+  <div class="flex min-h-dvh flex-col">
+    <landing-header />
 
     <main class="grow">
       <slot />
     </main>
 
-    <footer>Footer</footer>
+    <landing-footer />
   </div>
 </template>
