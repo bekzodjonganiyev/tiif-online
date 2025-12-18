@@ -10,7 +10,7 @@
 @plugin "@tailwindcss/typography";
 
 :root{
-  --primary-gradient: linear-gradient(180deg, rgba(0, 56, 116, 0) 0%, #003874 13.19%);
+  --primary-gradient: linear-gradient(180deg, #ffffff00, #003874);
 }
 
 html {

@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss"
-import { green, amber, red, sky, zinc } from "tailwindcss/colors"
+import _colors, { green, amber, red, sky, zinc } from "tailwindcss/colors"
 
 import typography from "@tailwindcss/typography"
 
@@ -42,7 +42,10 @@ export default <Partial<Config>>{
   content: ["app/**/*.{js,vue,ts}"],
   theme: {
     extend: {
-      colors,
+      colors: {
+        ..._colors,
+        ...colors
+      },
       fontFamily: {
         sans: ["Nexa", "sans-serif"]
       },
