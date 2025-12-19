@@ -1,17 +1,34 @@
 <script setup lang="ts">
 import LogoWhite from "@/shared/assets/icons/svg/logo-white.svg"
+import { ProfileButton } from "@/modules/profile"
+
+const navLinks = [
+  { name: "About forum", href: "#" },
+  { name: "Agenda", href: "#" },
+  { name: "Speakers", href: "#" },
+  { name: "Participants", href: "#" },
+  { name: "Sponsorship", href: "#" },
+  { name: "Media", href: "#" },
+  { name: "Contact", href: "#" }
+]
 </script>
 
 <template>
   <header class="fixed top-0 z-30 w-full bg-[#00387499] backdrop-blur-sm">
     <nav class="container flex h-16 items-center justify-between px-4">
-      <!-- <div class="">Landing Header</div> -->
-      <logo-white class="" />
+      <nuxt-link to="/">
+        <logo-white />
+      </nuxt-link>
+
       <ul class="flex space-x-4">
-        <li><a class="text-white hover:underline" href="#">Home</a></li>
-        <li><a class="text-white hover:underline" href="#">About</a></li>
-        <li><a class="text-white hover:underline" href="#">Contact</a></li>
+        <li v-for="link in navLinks" :key="link.name">
+          <nuxt-link class="uppercase text-white hover:underline" :to="link.href">{{ link.name }}</nuxt-link>
+        </li>
       </ul>
+
+      <client-only>
+        <profile-button />
+      </client-only>
     </nav>
   </header>
 </template>
