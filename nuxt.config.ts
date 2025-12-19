@@ -77,7 +77,7 @@ export default defineNuxtConfig({
     customCollections: [
       {
         prefix: "fig",
-        dir: "./app/shared/assets/icons/custom-icons"
+        dir: "./app/shared/assets/icons/fig"
       }
     ]
   },
