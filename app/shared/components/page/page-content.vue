@@ -5,8 +5,8 @@ defineProps<{
 </script>
 
 <template>
-  <section class="w-full bg-primary-950 text-white">
-    <div class="container" :class="{ '-mt-32': !disableNegativeMargin }">
+  <section class="w-full bg-primary-950 pb-20 text-white">
+    <div v-bind="$attrs" class="container" :class="{ '-mt-32': !disableNegativeMargin }">
       <slot />
     </div>
   </section>

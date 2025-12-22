@@ -6,7 +6,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -17,7 +17,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%; /* Read readme for details ascent-override and descent-override */
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -28,7 +28,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -39,7 +39,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -50,7 +50,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -61,7 +61,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -72,7 +72,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -83,7 +83,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -94,7 +94,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -105,7 +105,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -116,7 +116,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -127,7 +127,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -138,7 +138,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -149,7 +149,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -160,7 +160,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -171,7 +171,7 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -182,7 +182,7 @@
     font-style: italic;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }
 
 @font-face {
@@ -193,5 +193,5 @@
     font-style: normal;
     font-display: swap;
     ascent-override: 90%;
-    descent-override: 10%;
+    descent-override: 30%;
 }

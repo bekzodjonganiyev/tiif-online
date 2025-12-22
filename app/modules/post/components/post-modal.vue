@@ -65,7 +65,9 @@ const onSave = async () => {
       </ui-form-group>
 
       <ui-form-group v-bind="hasError('body')" required :label="$t('labels.post_body')">
-        <tinymce-editor v-model="form.body" :placeholder="$t('labels.post_body')" />
+        <client-only>
+          <tinymce-editor v-model="form.body" :placeholder="$t('labels.post_body')" />
+        </client-only>
       </ui-form-group>
 
       <ui-form-group v-bind="hasError('meta_desc')" required :label="$t('labels.meta_description')">

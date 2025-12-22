@@ -65,7 +65,7 @@ export default <Partial<Config>>{
         "3xl": "20rem"
       },
       screens: {
-        DEFAULT: "1440px"
+        DEFAULT: "1240px"
       }
     }
   },

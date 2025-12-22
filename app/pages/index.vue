@@ -1,9 +1,5 @@
 <script setup lang="ts">
-import Image from "../../public/images/registration.png"
-
-definePageMeta({
-  layout: "default"
-})
+import Image from "../../public/images/restaurant.png"
 </script>
 
 <template>

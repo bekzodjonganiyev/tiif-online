@@ -3,13 +3,13 @@ import LogoWhite from "@/shared/assets/icons/svg/logo-white.svg"
 import { ProfileButton } from "@/modules/profile"
 
 const navLinks = [
-  { name: "About forum", href: "#" },
-  { name: "Agenda", href: "#" },
-  { name: "Speakers", href: "#" },
-  { name: "Participants", href: "#" },
+  { name: "About forum", href: "/about-forum/forum-venue" },
+  { name: "Agenda", href: "/agenda" },
+  { name: "Speakers", href: "/speakers" },
+  { name: "Participants", href: "/participants/general-participants" },
   { name: "Sponsorship", href: "#" },
-  { name: "Media", href: "#" },
-  { name: "Contact", href: "#" }
+  { name: "Media", href: "/media/news" },
+  { name: "Contact", href: "/contact" }
 ]
 </script>
 

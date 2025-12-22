@@ -1,5 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+// const { $session } = useNuxtApp()
+</script>
 
 <template>
-  <button class="flex items-center rounded-full bg-white/10 px-4 py-2 text-white hover:bg-white/20">Profile</button>
+  <ui-button
+    class="!bg-white/30 !text-white"
+    variant="flat"
+    color="secondary"
+    rounded
+    icon-name="fig:user"
+    icon-position="left"
+    icon-class="text-xl"
+    label="Login"
+  />
 </template>
