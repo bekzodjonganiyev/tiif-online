@@ -48,7 +48,7 @@
 }
 
 .ui-dropdown-item-primary {
-  @apply text-primary-600 dark:text-primary-500;
+  @apply text-primary-800 dark:text-primary-500;
 }
 
 .ui-dropdown-item-secondary {

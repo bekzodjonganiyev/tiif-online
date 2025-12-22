@@ -22,7 +22,7 @@
   }
 
   &.is-active {
-    @apply border-primary-600 ring-1 ring-primary-600 dark:border-primary-500 dark:ring-primary-500;
+    @apply border-primary-800 ring-1 ring-primary-800 dark:border-primary-500 dark:ring-primary-500;
   }
 
   &-invalid,
@@ -157,7 +157,7 @@
 
 .multiselect-spinner {
   mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' fill='currentColor' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M456.433 371.72l-27.79-16.045c-7.192-4.152-10.052-13.136-6.487-20.636 25.82-54.328 23.566-118.602-6.768-171.03-30.265-52.529-84.802-86.621-144.76-91.424C262.35 71.922 256 64.953 256 56.649V24.56c0-9.31 7.916-16.609 17.204-15.96 81.795 5.717 156.412 51.902 197.611 123.408 41.301 71.385 43.99 159.096 8.042 232.792-4.082 8.369-14.361 11.575-22.424 6.92z'%3E%3C/path%3E%3C/svg%3E");
-  @apply z-10 mr-2.5 h-4 w-4 flex-shrink-0 flex-grow-0 animate-spin bg-primary-600 bg-center bg-no-repeat rtl:ml-2.5 rtl:mr-0;
+  @apply z-10 mr-2.5 h-4 w-4 flex-shrink-0 flex-grow-0 animate-spin bg-primary-800 bg-center bg-no-repeat rtl:ml-2.5 rtl:mr-0;
 }
 
 .multiselect-inifite {
@@ -166,7 +166,7 @@
 
 .multiselect-inifite-spinner {
   mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' fill='currentColor' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M456.433 371.72l-27.79-16.045c-7.192-4.152-10.052-13.136-6.487-20.636 25.82-54.328 23.566-118.602-6.768-171.03-30.265-52.529-84.802-86.621-144.76-91.424C262.35 71.922 256 64.953 256 56.649V24.56c0-9.31 7.916-16.609 17.204-15.96 81.795 5.717 156.412 51.902 197.611 123.408 41.301 71.385 43.99 159.096 8.042 232.792-4.082 8.369-14.361 11.575-22.424 6.92z'%3E%3C/path%3E%3C/svg%3E");
-  @apply z-10 m-2.5 h-4 w-4 flex-shrink-0 flex-grow-0 animate-spin bg-primary-600 bg-center bg-no-repeat;
+  @apply z-10 m-2.5 h-4 w-4 flex-shrink-0 flex-grow-0 animate-spin bg-primary-800 bg-center bg-no-repeat;
 }
 
 .multiselect-dropdown {
@@ -211,11 +211,11 @@
   }
 
   &.is-selected.is-pointed {
-    @apply bg-primary-600 text-white opacity-90;
+    @apply bg-primary-800 text-white opacity-90;
   }
 
   &.is-selected.is-disabled {
-    @apply cursor-not-allowed bg-primary-600 bg-opacity-50 text-primary-100;
+    @apply cursor-not-allowed bg-primary-800 bg-opacity-50 text-primary-100;
   }
 }
 
@@ -231,7 +231,7 @@
   }
 
   &.is-selected {
-    @apply bg-primary-600 text-white;
+    @apply bg-primary-800 text-white;
   }
 
   &.is-disabled {
@@ -239,7 +239,7 @@
   }
 
   &.is-selected.is-pointed {
-    @apply bg-primary-600 text-white opacity-90;
+    @apply bg-primary-800 text-white opacity-90;
   }
 
   &.is-selected.is-disabled {

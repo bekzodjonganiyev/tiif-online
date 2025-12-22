@@ -49,7 +49,7 @@
 
     &.vsm--link_active.vsm--link_level-1,
     &.router-link-active.vsm--link_level-1 {
-      @apply bg-primary-600 text-white;
+      @apply bg-primary-800 text-white;
 
       & .vsm--icon {
         @apply text-white;
@@ -281,16 +281,16 @@
 
     &.vsm--link_active.vsm--link_level-1,
     &.router-link-active.vsm--link_level-1 {
-      @apply font-semibold text-primary-600;
+      @apply font-semibold text-primary-800;
 
       & .vsm--icon {
-        @apply text-primary-600;
+        @apply text-primary-800;
       }
     }
 
     &.vsm--link_active.vsm--link_level-2,
     &.router-link-active.vsm--link_level-2 {
-      @apply bg-primary-600 text-white;
+      @apply bg-primary-800 text-white;
       
       & .vsm--icon {
         @apply text-white;
@@ -447,7 +447,7 @@
     }
 
     &.active {
-      @apply bg-primary-600 text-white;
+      @apply bg-primary-800 text-white;
     }
   }
 }
