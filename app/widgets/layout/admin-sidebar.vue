@@ -26,64 +26,89 @@ const menu = computed<SidebarMenuList>(() => [
     href: localePath("/admin")
   },
   {
-    title: t("labels.session"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:user" } },
-    href: localePath("/admin/session")
+    title: t("labels.applications"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
+    href: localePath("/admin/applications")
   },
   {
-    title: t("labels.event"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar" } },
-    href: localePath("/admin/event")
+    title: t("labels.media"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
+    child: [
+      {
+        title: t("labels.post"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:newspaper" } },
+        href: localePath("/admin/post")
+      },
+      {
+        title: t("labels.video"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:video" } },
+        href: localePath("/admin/video")
+      }
+    ]
   },
   {
-    title: t("labels.direction"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:compass" } },
-    href: localePath("/admin/direction")
+    title: t("labels.services"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
+    child: [
+      {
+        title: t("labels.hotel"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:hotel" } },
+        href: localePath("/admin/hotel")
+      },
+      {
+        title: t("labels.restaurant"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:utensils" } },
+        href: localePath("/admin/restaurant")
+      },
+      {
+        title: t("labels.rental"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:car-front" } },
+        href: localePath("/admin/rental")
+      }
+    ]
   },
   {
-    title: t("labels.category"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:tags" } },
-    href: localePath("/admin/category")
-  },
-  {
-    title: t("labels.post"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:newspaper" } },
-    href: localePath("/admin/post")
-  },
-  {
-    title: t("labels.agenda"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar-days" } },
-    href: localePath("/admin/agenda")
-  },
-  {
-    title: t("labels.faq"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
-    href: localePath("/admin/faq")
-  },
-  {
-    title: t("labels.hotel"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:hotel" } },
-    href: localePath("/admin/hotel")
-  },
-  {
-    title: t("labels.restaurant"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:utensils" } },
-    href: localePath("/admin/restaurant")
-  },
-  {
-    title: t("labels.rental"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:car-front" } },
-    href: localePath("/admin/rental")
-  },
-  {
-    title: t("labels.speaker"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:file-user" } },
-    href: localePath("/admin/speaker")
-  },
-  {
-    title: t("labels.video"),
-    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:video" } },
-    href: localePath("/admin/video")
+    title: t("labels.forum"),
+    icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
+    child: [
+      {
+        title: t("labels.session"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:user" } },
+        href: localePath("/admin/session")
+      },
+      {
+        title: t("labels.event"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar" } },
+        href: localePath("/admin/event")
+      },
+      {
+        title: t("labels.direction"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:compass" } },
+        href: localePath("/admin/direction")
+      },
+      {
+        title: t("labels.category"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:tags" } },
+        href: localePath("/admin/category")
+      },
+
+      {
+        title: t("labels.agenda"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:calendar-days" } },
+        href: localePath("/admin/agenda")
+      },
+      {
+        title: t("labels.faq"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:help-circle" } },
+        href: localePath("/admin/faq")
+      },
+
+      {
+        title: t("labels.speaker"),
+        icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:file-user" } },
+        href: localePath("/admin/speaker")
+      }
+    ]
   }
 ])
 

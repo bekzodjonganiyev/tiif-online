@@ -4,7 +4,7 @@
 
 <template>
   <ui-button
-    class="!bg-white/30 !text-white"
+    class="!bg-white/30 !text-white hover:!bg-white/50"
     variant="flat"
     color="secondary"
     rounded

@@ -3,12 +3,42 @@ import LogoWhite from "@/shared/assets/icons/svg/logo-white.svg"
 import { ProfileButton } from "@/modules/profile"
 
 const navLinks = [
-  { name: "About forum", href: "/about-forum/forum-venue" },
+  {
+    name: "About forum",
+    href: "/about-forum/forum-venue",
+    children: [
+      { name: "Forum vanue", href: "/about-forum/forum-venue" },
+      { name: "Exhibition", href: "/about-forum/exhibition" },
+      { name: "Faq", href: "/about-forum/faq" },
+      { name: "Organizing Committee", href: "/about-forum/organizing-committeee" }
+    ]
+  },
   { name: "Agenda", href: "/agenda" },
   { name: "Speakers", href: "/speakers" },
-  { name: "Participants", href: "/participants/general-participants" },
+  {
+    name: "Participants",
+    href: "/participants/general-participants",
+    children: [
+      { name: "General participants", href: "/participants/general-participants" },
+      { name: "Participation as a speaker", href: "/participants/participants-as-speaker" },
+      { name: "Entry to uzbeksitsan", href: "/participants/enrty-to-uzbekistan" },
+      { name: "Why Uzbekistan", href: "/participants/why-uzbekistan" },
+      { name: "Vehicle Rental", href: "/participants/vehicle-rental" },
+      { name: "Hotels", href: "/participants/hotels" },
+      { name: "Restaurants", href: "/participants/restaurants" }
+    ]
+  },
   { name: "Sponsorship", href: "#" },
-  { name: "Media", href: "/media/news" },
+  {
+    name: "Media",
+    href: "/media/news",
+    children: [
+      { name: "News", href: "/media/news" },
+      { name: "Acknowladgment policy", href: "/media/acknowladgment-policy" },
+      { name: "Media Accreditation", href: "/media/media-accreditation" },
+      { name: "Videos", href: "/media/videos" }
+    ]
+  },
   { name: "Contact", href: "/contact" }
 ]
 </script>
@@ -20,9 +50,22 @@ const navLinks = [
         <logo-white />
       </nuxt-link>
 
-      <ul class="flex space-x-4">
-        <li v-for="link in navLinks" :key="link.name">
-          <nuxt-link class="uppercase text-white hover:underline" :to="link.href">{{ link.name }}</nuxt-link>
+      <ul class="flex">
+        <li v-for="link in navLinks" class="group relative uppercase" :key="link.name">
+          <nuxt-link
+            class="h-full w-full rounded-sm px-3 py-1.5 text-white transition-all group-hover:bg-white/30"
+            :to="link.href"
+          >
+            {{ link.name }}
+          </nuxt-link>
+
+          <ul v-if="link.children" class="invisible absolute bg-white/50 group-hover:visible">
+            <li v-for="child in link.children" :key="child.name">
+              <nuxt-link class="block px-3 py-1 text-white hover:bg-white/30" :to="child.href">
+                {{ child.name }}
+              </nuxt-link>
+            </li>
+          </ul>
         </li>
       </ul>
 
