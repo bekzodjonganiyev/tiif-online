@@ -13,7 +13,7 @@ const store = useLayoutStore()
       <div class="app-content">
         <admin-header />
 
-        <main>
+        <main class="bg-white">
           <slot />
         </main>
       </div>

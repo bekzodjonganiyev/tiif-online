@@ -26,7 +26,7 @@ const menu = computed<SidebarMenuList>(() => [
     href: localePath("/admin")
   },
   {
-    title: t("labels.applications"),
+    title: t("labels.application"),
     icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
     href: localePath("/admin/applications")
   },
@@ -47,7 +47,7 @@ const menu = computed<SidebarMenuList>(() => [
     ]
   },
   {
-    title: t("labels.services"),
+    title: t("labels.service"),
     icon: { element: "icon", class: "text-xl", attributes: { name: "lucide:layout-dashboard" } },
     child: [
       {

@@ -1,5 +1,9 @@
 {
   "labels": {
+    "application": "Applications",
+    "media": "Media",
+    "service": "Services",
+    "forum": "Forum",
     "session": "Sessions",
     "session_title": "Session Title",
     "session_date": "Session Date",

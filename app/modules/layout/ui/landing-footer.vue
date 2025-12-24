@@ -5,7 +5,7 @@ import FooterUnionLeft from "@/shared/assets/icons/svg/footer-union-right.svg"
 
 <template>
   <footer
-    class="relative grid min-h-[500px] w-full place-items-center overflow-hidden border-t-2 border-secondary-400 bg-primary-950 py-10 text-white"
+    class="relative grid min-h-[500px] w-full place-items-center overflow-hidden border-t-2 border-secondary-300 bg-primary-950 py-10 text-white"
   >
     <!-- O'ng va chap tomondagi Naqshlar -->
     <footer-union-left class="absolute bottom-0 left-0 h-full" />

@@ -41,7 +41,7 @@ export default defineNuxtConfig({
       viewport: "width=device-width, initial-scale=1",
       title: "Bosh sahifa",
       titleTemplate: "%s | Tiff online",
-      link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" }]
+      link: [{ rel: "icon", type: "image/png", href: "/favicon.png" }]
     }
   },
 
