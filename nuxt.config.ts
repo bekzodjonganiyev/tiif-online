@@ -34,8 +34,8 @@ export default defineNuxtConfig({
   ],
 
   app: {
-    pageTransition: { name: "fade", mode: "out-in" },
-    layoutTransition: { name: "fade", mode: "out-in" },
+    // pageTransition: { name: "fade", mode: "out-in" },
+    // layoutTransition: { name: "fade", mode: "out-in" },
     head: {
       charset: "utf-8",
       viewport: "width=device-width, initial-scale=1",
@@ -78,6 +78,10 @@ export default defineNuxtConfig({
       {
         prefix: "fig",
         dir: "./app/shared/assets/icons/fig"
+      },
+      {
+        prefix: "category",
+        dir: "./app/shared/assets/icons/category"
       }
     ]
   },

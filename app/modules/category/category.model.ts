@@ -12,6 +12,7 @@ export interface ICategory {
   cv_required: boolean
   accreditation_required: boolean
   session_required: boolean
+  direction_required: boolean
   show_in_register: boolean
   status: boolean
 }
@@ -31,6 +32,7 @@ export class CategoryDTO {
   cv_required: boolean = false
   accreditation_required: boolean = false
   session_required: boolean = false
+  direction_required: boolean = false
   show_in_register: boolean = false
   status: boolean = false
 

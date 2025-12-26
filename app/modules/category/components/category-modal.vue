@@ -20,6 +20,7 @@ const rules = computed(() => ({
   cv_required: { required },
   accreditation_required: { required },
   session_required: { required },
+  direction_required: { required },
   show_in_register: { required },
   status: { required: requiredIf(() => editing.value) }
 }))
@@ -88,6 +89,13 @@ const onSave = async () => {
         <ui-switch
           v-model="form.session_required"
           :label="form.session_required ? $t('labels.yes') : $t('labels.no')"
+        />
+      </ui-form-group>
+
+      <ui-form-group v-bind="hasError('direction_required')" :label="$t('labels.direction_required')">
+        <ui-switch
+          v-model="form.direction_required"
+          :label="form.direction_required ? $t('labels.yes') : $t('labels.no')"
         />
       </ui-form-group>
 

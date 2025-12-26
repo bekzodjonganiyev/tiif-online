@@ -8,5 +8,6 @@ type Step = {
   buttonLabel: string
   icon: string
   isCompleted: boolean
+  isValid: boolean
   component: Component // Added component field
 }

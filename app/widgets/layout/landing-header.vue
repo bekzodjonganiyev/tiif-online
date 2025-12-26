@@ -58,7 +58,7 @@ const navLinks = [
 
           <!-- Sub menu indicator -->
           <span v-if="link.children?.length" class="absolute left-1/2 top-4 h-1 w-0 -translate-x-4 transform bg-white">
-            <icon name="fig:tringle" />
+            <icon class="text-secondary-400o" name="fig:tringle" />
           </span>
 
           <ul

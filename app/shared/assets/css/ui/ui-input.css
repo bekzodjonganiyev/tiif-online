@@ -64,11 +64,11 @@
     @apply right-0 z-10;
   }
 
-  .before ~ .ui-input {
+  .before~.ui-input {
     @apply pl-9;
   }
 
-  .after ~ .ui-input {
+  .after~.ui-input {
     @apply pr-9;
   }
 }
@@ -164,6 +164,7 @@ input:-webkit-autofill:active {
 }
 
 .dark {
+
   & input:-webkit-autofill,
   & input:-webkit-autofill:hover,
   & input:-webkit-autofill:focus,
@@ -176,6 +177,7 @@ input:-webkit-autofill:active {
 }
 
 .spin-btn {
+
   &::-webkit-inner-spin-button,
   &::-webkit-outer-spin-button {
     -webkit-appearance: none;
@@ -185,4 +187,66 @@ input:-webkit-autofill:active {
     @apply absolute bottom-0 right-0 top-0 m-0 w-9 cursor-pointer appearance-none opacity-100;
     @apply bg-contain bg-no-repeat transition-opacity duration-300 ease-in-out dark:invert;
   }
+}
+
+
+.vti__dropdown,
+.vti__input {
+  border: 1px solid !important;
+  @apply rounded-md !important;
+
+}
+
+.vti__input {
+  @apply text-base h-11 rounded-tl-none rounded-bl-none px-4 border-l-0 !important;
+}
+
+.vti__dropdown {
+  @apply rounded-tr-none rounded-br-none border-r-0 !important;
+}
+
+.vti__selection {
+  @apply justify-center;
+
+  .vti__flag {
+    @apply text-4xl !important;
+  }
+}
+
+.vti__dropdown-list {
+  @apply bg-white/10 border-white/40 backdrop-blur-sm z-10 !important;
+}
+
+.vti__dropdown-item.highlighted {
+  @apply bg-white/30 !important;
+}
+
+.vue-tel-input {
+  @apply border-none ring-0 !important;
+
+  .vti__dropdown,
+  .vti__input {
+    @apply bg-white/10 border-none !important;
+  }
+}
+
+.vue-tel-input.secondary {
+
+  .vti__dropdown,
+  .vti__input {
+    @apply border-white/40 bg-white/30 !important;
+  }
+
+  .vti__input {
+    @apply text-white;
+  }
+
+  .vti__dropdown-arrow {
+    @apply text-secondary-400;
+  }
+}
+
+.invalid .vti__input,
+.invalid .vti__dropdown {
+  @apply border-red-600 ring-red-600 !important;
 }

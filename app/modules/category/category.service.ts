@@ -53,10 +53,11 @@ export const useCategoryService = () => {
     // Save or update based on ID
     const action = form.value.id ? api.updateCategory : api.saveCategory
 
+    // Set existing image ID on update
+    if (image.value.id) form.value.icon = image.value.id
+
     // Upload image and set fileId
-    if (image.value.file) {
-      form.value.icon = await uploadCategoryImage()
-    }
+    if (image.value.file) form.value.icon = await uploadCategoryImage()
 
     action(form.value)
       .then(() => {

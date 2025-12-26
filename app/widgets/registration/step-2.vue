@@ -1,7 +1,27 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { useRegistrationStore } from "./registration.store"
+
+const el = useTemplateRef<HTMLElement | null>("el")
+const { arrivedState } = useScroll(el)
+
+const store = useRegistrationStore()
+const { validations } = storeToRefs(store)
+
+// Validate this step here
+watch(
+  () => arrivedState.bottom,
+  () => {
+    validations.value.step_2 = arrivedState.bottom
+  }
+)
+</script>
 
 <template>
-  <page-text title="Privacy Policy for Tashkent International Forum IV (10-11-12 June 2025)">
+  <page-text
+    class="h-96 overflow-y-scroll"
+    ref="el"
+    title="Privacy Policy for Tashkent International Forum IV (10-11-12 June 2025)"
+  >
     <p class="mb-10">
       This Privacy Policy outlines the practices and procedures regarding the collection, use, and protection of
       personal information for the Tashkent International Forum IV scheduled on 10–11–12 June 2025. By accessing and

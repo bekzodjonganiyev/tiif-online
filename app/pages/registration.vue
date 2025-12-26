@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import RegisterForm from "~/modules/landing/register-form.vue"
+import { RegistrationForm } from "@/widgets/registration"
 </script>
 
 <template>
   <div class="grid">
     <page-hero title="Registration" :image="'/images/registration.png'" />
     <page-content>
-      <RegisterForm />
+      <registration-form />
     </page-content>
   </div>
 </template>
