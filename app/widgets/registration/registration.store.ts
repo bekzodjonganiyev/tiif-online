@@ -1,4 +1,5 @@
 import type { ICategory } from "./registration.model"
+import { RegisterDTO } from "./registration.model"
 
 export const useRegistrationStore = defineStore("registration", () => {
   const validations = reactive({
@@ -9,5 +10,7 @@ export const useRegistrationStore = defineStore("registration", () => {
 
   const category = ref<ICategory>()
 
-  return { validations, category }
+  const form = ref<RegisterDTO>(new RegisterDTO())
+
+  return { validations, category, form }
 })

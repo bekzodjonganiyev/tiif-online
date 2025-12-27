@@ -55,7 +55,7 @@ const statistics = [
       <div class="relative">
         <img src="/images/home-page-video-union.png" alt="Tiif online" />
         <icon
-          class="absolute left-2 top-1/2 -translate-y-1/2 cursor-pointer text-7xl hover:opacity-80"
+          class="absolute left-2 top-1/2 -translate-y-1/2 cursor-pointer text-7xl text-secondary-400 hover:opacity-80"
           name="fig:play"
         />
       </div>
