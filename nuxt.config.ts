@@ -82,6 +82,10 @@ export default defineNuxtConfig({
       {
         prefix: "category",
         dir: "./app/shared/assets/icons/category"
+      },
+      {
+        prefix: "logo",
+        dir: "./app/shared/assets/icons/logo"
       }
     ]
   },

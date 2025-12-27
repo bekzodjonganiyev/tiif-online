@@ -4,7 +4,7 @@ import { LandingFooter } from "@/modules/layout"
 </script>
 
 <template>
-  <div class="flex min-h-dvh flex-col">
+  <div class="flex min-h-dvh flex-col overflow-x-hidden">
     <landing-header />
 
     <main class="grow">
